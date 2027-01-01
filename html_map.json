@@ -1,0 +1,4628 @@
+{
+  "basket_minigame_faq.html": {
+    "bom": false,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n\t<head>\n\t\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n\t\t<style>\n\t\t\tbody { background-color:transparent; color:#753600; font-family:Arial; font-size: 12pt;  }\n\t\t\ta { color:#c24300; }\n\t\t\t.center_image_container {\n\t\t\t\ttext-align: center;\n\t\t\t}\n\t\t</style>\n\t</head>\n\t<body>\n\t\t\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0001",
+        "en": "<a name=\"top\">\n\t\t\t<a href=\"#ref11\">How to Play</a>"
+      },
+      {
+        "type": "raw",
+        "val": "</br>\n\t\t\t<a href=\"#ref12\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0002",
+        "en": "Bonuses"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref13\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0003",
+        "en": "Sweet Helpers"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref14\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0004",
+        "en": "Moves"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref15\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0005",
+        "en": "How to add moves"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref16\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0006",
+        "en": "How to get balloons"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref17\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0007",
+        "en": "Where to get birthday cards"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref18\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0008",
+        "en": "Tips"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t</br>\n\t\t\t\n\t\t\t<a name=\"ref11\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0009",
+        "en": "How to Play"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0010",
+        "en": "Make a chain of 3 or more candies of the same type. To do this, just drag your finger over the candies you want to combine, like this:"
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<div class=\"center_image_container\">\n\t\t\t\t<img src=\"../minigame_connect.png\"/>\n\t\t\t</div><br/>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0011",
+        "en": "The more candies you combine, the more points you earn!"
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref12\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0002",
+        "en": "Bonuses"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br/>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0013",
+        "en": "Bonuses can be very helpful. They appear when you make a long chain of candies:"
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<div class=\"left_image_container\">\n\t\t\t\t<img src=\"../minigame_bonus_3.png\"/>\n\t\t\t</div>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0014",
+        "en": "Doubles your points."
+      },
+      {
+        "type": "raw",
+        "val": "<br/><br/>\n\t\t\t\n\t\t\t<div class=\"left_image_container\">\n\t\t\t\t<img src=\"../minigame_bonus_1.png\"/>\n\t\t\t</div>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0015",
+        "en": "Gives you an extra move."
+      },
+      {
+        "type": "raw",
+        "val": "<br/><br/>\n\t\t\t\n\t\t\t<div class=\"left_image_container\">\n\t\t\t\t<img src=\"../minigame_bonus_2.png\"/>\n\t\t\t</div>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0016",
+        "en": "Removes all candies of this type."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref13\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0003",
+        "en": "Sweet Helpers"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0017",
+        "en": "Found yourself in a sticky situation? There's always a way out - just activate a helper."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<div class=\"center_image_container\">\n\t\t\t\t<img src=\"../bd_stroke_cock_lollipop.png\"/>\n\t\t\t</div><br/>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0018",
+        "en": "The Rooster removes one candy of your choice. Select it and then tap the tile you want to clear."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t\n\t\t\t<div class=\"center_image_container\">\n\t\t\t\t<img src=\"../bd_alltaste_candy.png\"/>\n\t\t\t</div><br/>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0019",
+        "en": "Are the odds against you? The Supersweet Lollipop will add lots of bonuses to the game! Just tap on it and then on any other candy."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t\n\t\t\t<div class=\"center_image_container\">\n\t\t\t\t<img src=\"../bd_explosive_cupcake.png\"/>\n\t\t\t</div><br/>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0020",
+        "en": "Feel like you're running out of combos? The Exploding Cupcake will help you take the heat off! Tap on the cupcake and then on any candy."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t\n\t\t\t<div class=\"center_image_container\">\n\t\t\t\t<img src=\"../corner_refresh_on.png\"/>\n\t\t\t</div><br/>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0021",
+        "en": "If there are barely any combos left, you can shuffle all the tiles. Alas, this doesn't preserve bonuses. This trick can only be used once."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref14\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0004",
+        "en": "Moves"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0022",
+        "en": "You can continue playing until you run out of moves. Always keep track of how many moves are left."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref15\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0005",
+        "en": "How to add moves"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0023",
+        "en": "If you fail to achieve a goal, you can add some more moves. You can do this in a special window that appears at the end of the game."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref16\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0006",
+        "en": "How to get balloons"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0024",
+        "en": "You get two balloons for every thousand points earned. When you reach 9,000 points, you will get two more bonus balloons for every extra thousand. After you earn 20,000 points, you'll no longer get balloons."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref17\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0007",
+        "en": "Where to get birthday cards"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0025",
+        "en": "Every time a gift appears over the basket, you get six birthday cards at once. You can also find cards in the gifts from time to time, or get them from the tourists who sometimes put them under the cake."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref18\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0008",
+        "en": "Tips"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t<ul>\n\t\t\t\t<li>"
+      },
+      {
+        "type": "slot",
+        "id": "H0026",
+        "en": "Bigger is better! A big chain will give you more points than two small ones. Sweet Helpers will also come in handy - they can be found in the Store at any time. You can visit the Store directly from the mini-game: just tap on the bonus you need."
+      },
+      {
+        "type": "raw",
+        "val": "</li>\n\t\t\t\t<li>"
+      },
+      {
+        "type": "slot",
+        "id": "H0027",
+        "en": "Two games with a low score will bring you less balloons than one game with a high score. Sometimes extra moves can significantly affect your score."
+      },
+      {
+        "type": "raw",
+        "val": "</li>\n\t\t\t\t<li>"
+      },
+      {
+        "type": "slot",
+        "id": "H0028",
+        "en": "Ran out of birtday cards a step away from filling the basket? No big deal, you can always find them in the Store."
+      },
+      {
+        "type": "raw",
+        "val": "</li>\n\t\t\t\t<li>"
+      },
+      {
+        "type": "slot",
+        "id": "H0029",
+        "en": "Don't like how the candies are arranged? Tap the shuffle button - it's free. But remember, it doesn't save bonuses."
+      },
+      {
+        "type": "raw",
+        "val": "</li>\n\t\t\t</ul>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t</body>\n</html>"
+      }
+    ]
+  },
+  "boss_faq.html": {
+    "bom": true,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n\t<head>\n\t\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n\t\t<style>\n\t\t\tbody { background-color:transparent; color:#753600; font-family:Arial; font-size: 12pt;  }\n\t\t\ta { color:#c24300; }\n\t\t\t.center_image_container {\n\t\t\t\ttext-align: center;\n\t\t\t}\n\t\t</style>\n\t</head>\n\t<body>\n\t\t\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0030",
+        "en": "<a name=\"top\">\n\t\t\t\n\t\t\t<a href=\"#ref11\">How to start battle with the boss?</a>"
+      },
+      {
+        "type": "raw",
+        "val": "</br>\n\t\t\t<a href=\"#ref12\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0031",
+        "en": "How to invite friends and allies?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref13\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0032",
+        "en": "How to fight?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref14\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0033",
+        "en": "How the reward is defined?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref15\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0034",
+        "en": "What if I lose?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref16\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0035",
+        "en": "How many times can I start a battle?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t</br>\n\t\t\t\n\t\t\t<p>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0036",
+        "en": "Dear friends, now you have a great chance to get even deeper to the world of Paradise Island and get acquainted with the one of the most powerful inhabitants of these places - bosses!"
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\t</p>\n\t\t\t<div class=\"center_image_container\">\n\t\t\t\t<img src=\"../pirateShipBossAvatar.png\"/>\n\t\t\t\t<img src=\"../ice_giantAvatar.png\"/>\n\t\t\t</div>\n\t\t\t<p>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0037",
+        "en": "Try your strength, fight with furious pirates, giants and other bosses alone or together with friends and get fabulous rare treasures, money and experience as a reward!"
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\t</p>\n\t\t\t<div class=\"center_image_container\">\n\t\t\t\t<img src=\"../shipboss_reward_chest.png\"/>\n\t\t\t\t<img src=\"../ice_giant_reward_chest.png\"/>\n\t\t\t</div>\n\t\t\t<a name=\"ref11\"></a>\n\t\t\t<p>\n\t\t\t\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0038",
+        "en": "How to start battle with the boss?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\t\t\t\n\t\t\t\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0039",
+        "en": "You can start your own fight, accept invitations from friends or find an opened battle of one of the players and join it. To get to the battle you need to collect the required resources, for example, Black Spots or Icicles."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\t\n\t\t\t<div class=\"center_image_container\">\n\t\t\t\t<img src=\"../black_mark.png\"/>\n\t\t\t\t<img src=\"../icicle.png\"/>\n\t\t\t</div>\n\t\t\t<p>\n\t\t\t\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0040",
+        "en": "You can get them from tourists or buy them in the window when starting a battle."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref12\"></a>\n\t\t\t<p>\n\t\t\t\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0031",
+        "en": "How to invite friends and allies?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0042",
+        "en": "Use the button “Invite” to invite friends to your battle. If you want other players to join your battle, remove the tick by “Invitation only”."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref13\"></a>\n\t\t\t<p>\n\t\t\t\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0032",
+        "en": "How to fight?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0043",
+        "en": "You need weapon to fight."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\t<div class=\"center_image_container\">\n\t\t\t\t<img src=\"../shipboss_weapon_gun.png\"/>\n\t\t\t\t<img src=\"../shipboss_weapon_cannon.png\"/>\n\t\t\t\t<img src=\"../battle_wood_sword.png\"/>\n\t\t\t</div>\n\t\t\t<p>\n\t\t\t\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0044",
+        "en": "You can get it by exchanging with special tourists or buy it in the battle window. Pay your attention that some weapon requires time for reload. More expensive weapon deal more damage and needs less time to be reloaded."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref14\"></a>\n\t\t\t<p>\n\t\t\t\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0033",
+        "en": "How the reward is defined?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0045",
+        "en": "You will get a unique chest, money and experience as a reward. If you take one of the prize places, defeated boss will present you new prizes with treasures for some time more."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0046",
+        "en": "The place you take depends on your activity in the battle."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref15\"></a>\n\t\t\t<p>\n\t\t\t\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0034",
+        "en": "What if I lose?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0047",
+        "en": "Don’t  be sad if you did not defeated the Boss in time. You will get a recognition prize for the dealt damage."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref16\"></a>\n\t\t\t<p>\n\t\t\t\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0035",
+        "en": "How many times can I start a battle?"
+      },
+      {
+        "type": "raw",
+        "val": "</b>\n\t\t\t\n\t\t\t<br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0048",
+        "en": "The number of battles is limited only by the time of the event. You can start new battle if you have finished the previous one and collected the reward for it."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t</body>\n</html>"
+      }
+    ]
+  },
+  "clans.html": {
+    "bom": true,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n<head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n    <style>\nbody { background-color:transparent; color:#753600; font-family:Arial; font-size: 12pt;  }\n        a { color:#c24300; }\n        .center_image_container {\n        text-align: center;\n        }\n    </style>\n</head>\n<body>\n\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0049",
+        "en": "<a name=\"top\">\n\n    <a href=\"#ref11\">What is an island union?</a>"
+      },
+      {
+        "type": "raw",
+        "val": "</br>\n    <a href=\"#ref12\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0050",
+        "en": "How do I join an union?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n    <a href=\"#ref13\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0051",
+        "en": "How do I make my own union?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n    <a href=\"#ref14\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0052",
+        "en": "How do I disband an union?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n    <a href=\"#ref15\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0053",
+        "en": "Rating points"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n    <a href=\"#ref16\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0054",
+        "en": "How do I get rating points?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n    <a href=\"#ref17\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0055",
+        "en": "How are rating points calculated?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n    </br>\n</a>\n\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0056",
+        "en": "Island unions"
+      },
+      {
+        "type": "raw",
+        "val": "</b></p>\n<a name=\"ref11\"></a>\n\n<p>\n    <b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0057",
+        "en": "What is an island union?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n</p>\n\n<p>\n    "
+      },
+      {
+        "type": "slot",
+        "id": "H0058",
+        "en": "An union is a union of islands that opens the door to new development for your Island. You can participate in union events, sign profitable contracts, and find like-minded accomplices. A separate chat is set up for the union to coordinate its efforts or simply have some friendly conversation."
+      },
+      {
+        "type": "raw",
+        "val": "\n    <br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<div class=\"center_image_container\">\n    <img src=\"../clan_hall_icon.png\"/>\n</div>\n\n<a name=\"ref12\"></a>\n\n<p>\n    <b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0050",
+        "en": "How do I join an union?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n</p>\n\n<p>\n    "
+      },
+      {
+        "type": "slot",
+        "id": "H0059",
+        "en": "You will need to build the Embassy to join an existing union. After you build it, you will be presented with a choice: create your own island union or join an existing one. If you choose \"Find union,\" you will be able to look through the island unions that are the best fits for you. Remember that you can only request to join one union, though you can withdraw your request whenever you want. Requests have two days to be reviewed until they are automatically withdrawn."
+      },
+      {
+        "type": "raw",
+        "val": "    <br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n<a name=\"ref13\"></a>\n\n<p>\n    <b>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0051",
+        "en": "How do I make my own union?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n</p>\n\n<p>\n    "
+      },
+      {
+        "type": "slot",
+        "id": "H0060",
+        "en": "You will need to build the Embassy to join an existing union. After you build it, you will be presented with a choice: create your own island union or join an existing one. If you choose to create your own, you will be asked to choose a name and emblem for your new union in addition to writing a brief description for other players to see. Be careful: union names can only contain letters, and you will not be able to change the name after the union is created."
+      },
+      {
+        "type": "raw",
+        "val": "    <br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n<a name=\"ref14\"></a>\n\n<p>\n    <b>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0052",
+        "en": "How do I disband an union?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n</p>\n\n<p>\n    "
+      },
+      {
+        "type": "slot",
+        "id": "H0061",
+        "en": "To disband your island union, first remove the other members. Then you will be able to leave the union yourself, at which point it will no longer exist. Remember that the union's progress will be irretrievably lost! Only union heads can disband unions."
+      },
+      {
+        "type": "raw",
+        "val": "     <br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0053",
+        "en": "Rating points"
+      },
+      {
+        "type": "raw",
+        "val": "</b></p>\n<a name=\"ref15\"></a>\n\n<p>\n    <b>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0062",
+        "en": "Why do I need rating points?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n</p>\n\n<p>\n    "
+      },
+      {
+        "type": "slot",
+        "id": "H0063",
+        "en": "Rating points identify the most successful island unions and players."
+      },
+      {
+        "type": "raw",
+        "val": "\n    <br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<div class=\"center_image_container\">\n    <img src=\"../clan_point.png\"/>\n</div>\n<a name=\"ref16\"></a>\n\n<p>\n    <b>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0054",
+        "en": "How do I get rating points?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n</p>\n\n<p>\n   "
+      },
+      {
+        "type": "slot",
+        "id": "H0064",
+        "en": "You can get rating points by visiting your Island every day, as well as by participating in the Merry Battles at the Coliseum. The more successful your union members are in battles, the higher the union's rating."
+      },
+      {
+        "type": "raw",
+        "val": "\n    <br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n<a name=\"ref17\"></a>\n\n<p>\n    <b>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0055",
+        "en": "How are rating points calculated?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n</p>\n\n<p>\n    "
+      },
+      {
+        "type": "slot",
+        "id": "H0065",
+        "en": "Players finishing first or second in Merry Battles win rating points for themselves and their unions after their victories."
+      },
+      {
+        "type": "raw",
+        "val": "\n    <br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0012",
+        "en": "Up"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n</p>\n\n</body>\n</html>"
+      }
+    ]
+  },
+  "error.html": {
+    "bom": false,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n<head>\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n\t<style>\n\t\tbody {\n\t\t\tbackground-color: transparent;\n\t\t\tcolor: #A40C09;\n\t\t\tfont-family: Arial;\n\t\t\tfont-size: 14px;\n\t\t\ttext-align: justify;\n\t\t}\n\t\ta {\n\t\t\tcolor:#000066;\n\t\t}\n\t\t.icon {\n\t\t\theight: 18px;\n\t\t}\n\t</style>\n</head>\n\n<body>\n\n<table width=\"100%\" height=\"100%\" cellpadding=0 cellspacing=0 border=0>\n<tr>\n\t<td valign=\"middle\">\n\t\t<h3 style=\"text-align:center\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0066",
+        "en": "Server connection failed. Please check your internet connection."
+      },
+      {
+        "type": "raw",
+        "val": "</h3>\n\t</td>\n</tr>\n</table>\n\n<body>\n</html>"
+      }
+    ]
+  },
+  "expedition_faq.html": {
+    "bom": false,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n\t<head>\n\t\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n\t\t<style>\n\t\t\tbody { background-color:transparent; color:#753600; font-family:Arial; font-size: 12pt;  }\n\t\t\ta { color:#c24300; }\n\t\t\t.center_image_container {\n\t\t\t\ttext-align: center;\n\t\t\t}\n\t\t</style>\n\t</head>\n\t<body>\n\t\t\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0067",
+        "en": "<a name=\"top\">\n\t\t\t\n\t\t\t<a href=\"#ref11\">What's a \"journey\"?</a>"
+      },
+      {
+        "type": "raw",
+        "val": "</br>\n\t\t\t<a href=\"#ref12\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0068",
+        "en": "How do you start a journey?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref13\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0069",
+        "en": "What's the difference between the locations?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref14\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0070",
+        "en": "What's the difference between the travelers?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref15\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0071",
+        "en": "How do you plot a route?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t<a href=\"#ref16\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0072",
+        "en": "What does \"repeat expedition\" mean?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t\t</br>\n\t\t\t<a name=\"ref11\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0073",
+        "en": "What's a \"journey\"?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0074",
+        "en": "A journey is an adventure into unexplored places on your Island. It's a way to win interesting prizes and find hidden caches of untold treasure!"
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref12\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0068",
+        "en": "How do you start a journey?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0075",
+        "en": "You need to open the expedition center to start a journey. To open the expedition center, set up equipment and allot money for the materials you need. The expedition center is on the beach to the right of the pier."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<div class=\"center_image_container\">\n\t\t\t\t<img src=\"../expeditionary_center_atlas.png\"/>\n\t\t\t</div>\n\t\t\t<br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0076",
+        "en": "To head off on an exciting journey, choose a location. Select a good team and plot your route. There's treasure close by - you just need to get to it!"
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref13\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0069",
+        "en": "What's the difference between the locations?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0077",
+        "en": "The expedition center has several locations to explore: the forest, the valley, the mountains, and the cave. These locations differ in terms of the difficulty and duration of the journeys. The more difficult the location, the more likely you are to find a valuable cache."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\t<div class=\"center_image_container\">\n\t\t\t\t<img src=\"../icon_expedition_forest.png\"/>\n\t\t\t\t<img src=\"../icon_expedition_valley.png\"/>\n\t\t\t\t<img src=\"../icon_expedition_mountains.png\"/>\n\t\t\t\t<img src=\"../icon_expedition_cave.png\"/>\n\t\t\t</div>\n\t\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref14\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0070",
+        "en": "What's the difference between the travelers?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0078",
+        "en": "Travelers differ in their skills and their ability to find rarer types of treasure. The more it costs to hire a traveler, the more useful they are. If you want to find the best prize chests, choose a capable team and embark on the more difficult expeditions."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref15\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0071",
+        "en": "How do you plot a route?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0079",
+        "en": "After you select your team, you need to plot your route. You need to find a route from the entrance on the left to the exit on the right. How quickly you manage that determines the final time of your journey. You can also choose to set the ideal route for 1 piastre. In that case, your journey time will be the shortest possible."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t<a name=\"ref16\"></a>\n\t\t\t<p>\n\t\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0072",
+        "en": "What does \"repeat expedition\" mean?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0080",
+        "en": "You can choose to put an existing expedition on repeat. To repeat an expedition with the existing team members and route, use certificates. Certificates can be purchased in the store or in the repeats menu. Certificates contain different numbers of activated repeats."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\t<br/>\n\t\t\t<div class=\"center_image_container\">\n\t\t\t\t<img src=\"../expedition_cert_1.png\"/>\n\t\t\t\t<img src=\"../expedition_cert_2.png\"/>\n\t\t\t\t<img src=\"../expedition_cert_3.png\"/>\n\t\t\t</div>\n\t\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t\t</p>\n\t\t\t\n\t\t\t</body>\n</html>"
+      }
+    ]
+  },
+  "halloween_faq.html": {
+    "bom": false,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n<head>\n    <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n    <style>\n        body { background-color:#FDF2C3; color:#753600; font-family:Arial; font-size: 12pt; }\n        a { color:#c24300; }\n        .center_image_container {\n        text-align: center;\n        }\n    </style>\n</head>\n<body>\n<a name=\"top\"></a>\n<p>\n    "
+      },
+      {
+        "type": "slot",
+        "id": "H0081",
+        "en": "Do you want a truly fantastic Halloween on your Island? Then you'll have to invite some very special guests. Here's some help on how to get that done."
+      },
+      {
+        "type": "raw",
+        "val": "\n</p>\n<a href=\"#ref11\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0082",
+        "en": "How do I summon monsters?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref12\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0083",
+        "en": "What do you need from those monsters?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref13\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0084",
+        "en": "How often do monsters appear?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref14\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0085",
+        "en": "What’s necessary to make sure that monsters come to my Island?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n</br>\n\n<a name=\"ref11\"></a>\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0082",
+        "en": "How do I summon monsters?"
+      },
+      {
+        "type": "raw",
+        "val": "</b>\n</br>\n   "
+      },
+      {
+        "type": "slot",
+        "id": "H0086",
+        "en": "Don’t offer luxurious hotel rooms to monsters; they will not be impressed. Monsters need special quarters to make them happy, such as a Grave, a Gloomy Tree or a Vampire’s Crypt. All these decorations can be found in our shop."
+      },
+      {
+        "type": "raw",
+        "val": "\n</p>\n<br/>\n    "
+      },
+      {
+        "type": "slot",
+        "id": "H0087",
+        "en": "Each decoration will increase the chance of a monster’s visit by 20%, yet no more than 100%."
+      },
+      {
+        "type": "raw",
+        "val": "\n    <br/>\n    "
+      },
+      {
+        "type": "slot",
+        "id": "H0088",
+        "en": "Do you want to summon a certain kind of monster? Here's a tip:"
+      },
+      {
+        "type": "raw",
+        "val": "\n</p>\n\n<div class=\"center_image_container\">\n    <img src=\"../hw_grave_icon.png\"/> <img src=\"../hw_moreevents_arrow_icon.png\"/> <img src=\"../hw_zombie_icon.png\"/> * 20%\n</div>\n<div class=\"center_image_container\">\n    <img src=\"../hw_scarytree_icon.png\"/>  <img src=\"../hw_moreevents_arrow_icon.png\"/> <img src=\"../hw_ghost_icon.png\"/> * 20%\n</div>\n<div class=\"center_image_container\">\n    <img src=\"../hw_crypt_icon.png\"/>  <img src=\"../hw_moreevents_arrow_icon.png\"/> <img src=\"../hw_vampire_icon.png\"/> * 20%\n</div>\n    <a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\n<br/>\n\n<a name=\"ref12\"></a>\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0083",
+        "en": "What do you need from those monsters?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br/>\n\t "
+      },
+      {
+        "type": "slot",
+        "id": "H0089",
+        "en": "Strange as it might seem, Vampires, Ghosts and Zombies are a great source of materials! Of course, you could get the materials you need for building by completing quests, but monsters will speed up the process of gathering resources."
+      },
+      {
+        "type": "raw",
+        "val": "\n    <br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref13\"></a>\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0084",
+        "en": "How often do monsters appear?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br/>\n\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0090",
+        "en": "Watch this timer: when the time runs out, monsters could appear. Note that the more monster lairs you have, the higher the probability is that monsters will visit your Island!"
+      },
+      {
+        "type": "raw",
+        "val": "\n\n\t<div class=\"center_image_container\">\n    <img src=\"../hw_timer_icon.png\"/>\n    </div>\n    <a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n    </p>\n\n<a name=\"ref14\"></a>\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0085",
+        "en": "What’s necessary to make sure that monsters come to my Island?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br/>\n\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0091",
+        "en": "You will need no less than five monster lairs of a certain type. For example, if you have five Gloomy Trees, a Ghost will come to your Island every half an hour. Don’t forget to remove the Trees if you have no need of the Ghosts any longer."
+      },
+      {
+        "type": "raw",
+        "val": "\n    <br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0092",
+        "en": "No more than 10 monsters can visit your Island at the same time!"
+      },
+      {
+        "type": "raw",
+        "val": "</b>\n</p>\n</body>\n</html>"
+      }
+    ]
+  },
+  "help.html": {
+    "bom": false,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n\t<head>\n\t\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n\t\t<style>\n\t\t\tbody { background-color:transparent; color:#ffffff; font-family:Arial; font-size: 12pt; text-align:justify; }\n\t\t\ta { color:#f5ca66; }\n\t\t\t</style>\n\t</head>\n\t<body>\n\t\t\n\t\t<a name=\"top\">\n\t\t\t<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\">\n    <tr>\n\t\t<td>\n\t\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0093",
+        "en": "<b>Support ID: </b><span id=\"support_id_container\"></span> <a href=\"#copy_support_id_to_buffer\">(copy)</a>"
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t</td>\n\t\t<td style=\"text-align:right;\">\n\t\t\t<a style=\"color:#ffffff; font-size: 10pt;\" href=\"http://www.game-insight.com/legal/privacy\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0094",
+        "en": "Privacy Policy"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t</td>\n\t</tr>\n</table>\n<a href=\"#ref11\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0095",
+        "en": "What is the game about?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref12\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0096",
+        "en": "How do I make money?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref13\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0097",
+        "en": "What is the Administrative Building for?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref14\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0098",
+        "en": "Why should I hire staff?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref15\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0099",
+        "en": "What is electricity for?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref16\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0100",
+        "en": "How do I level up?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref17\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0101",
+        "en": "How do I earn gold piastres?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref18\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0102",
+        "en": "How do I start a new game?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n</br>\n<a href=\"#ref21\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0103",
+        "en": "There is a pier on the island. What is it for?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref22\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0104",
+        "en": "What do the red buoys in the ocean mean?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref23\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0105",
+        "en": "How can I increase the swim area?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref24\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0106",
+        "en": "How can I get more territory to build on?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref25\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0107",
+        "en": "Where can tourists go?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n</br>\n<a href=\"#ref31\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0108",
+        "en": "How do I build things?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref32\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0109",
+        "en": "When I try to build something, I get a message that I don't have enough staff. How do I hire staff?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref33\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0110",
+        "en": "What's the right way to build a road? Why can't I build one?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref34\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0111",
+        "en": "Can I put buildings anywhere?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref35\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0112",
+        "en": "How do I get rid of obstacles and clutter?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref36\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0113",
+        "en": "A monkey wrench and hammer icon has appeared over a building. What does that mean?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref37\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0114",
+        "en": "Why should I upgrade buildings?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref38\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0115",
+        "en": "Why would I need to demolish anything?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref39\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0116",
+        "en": "What types of buildings can I build?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref310\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0117",
+        "en": "How do I move buildings?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n</br>\n<a href=\"#ref41\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0118",
+        "en": "What are journeys?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref42\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0119",
+        "en": "All right! How do I go on a journey?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref43\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0120",
+        "en": "What is the difference between locations?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref44\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0121",
+        "en": "What is the difference between travelers?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref45\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0122",
+        "en": "How do I map out an expedition route?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref46\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0123",
+        "en": "What does \"repeat the expedition\" mean?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n</br>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0124",
+        "en": "Game Basics"
+      },
+      {
+        "type": "raw",
+        "val": "</b></p>\n\n<a name=\"ref11\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0095",
+        "en": "What is the game about?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0125",
+        "en": "You are the chief manager of your island. Build hotels and stores, restaurants and entertainment venues, collect profit from them, and expand your resort."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref12\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0096",
+        "en": "How do I make money?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0127",
+        "en": "Tourists bring in the lion's share of your profit. They come to your island on vacation and spend money on goods and services. All buildings (except non-commercial ones) produce profit thanks to tourism, although buildings' rates of production and profit caps may vary. If you see a dollar sign"
+      },
+      {
+        "type": "raw",
+        "val": " <img src=\"../money_bucks.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0128",
+        "en": "over a building, it means you need to collect its profit for the building to resume business."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref13\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0097",
+        "en": "What is the Administrative Building for?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0129",
+        "en": "The Administrative Building houses your headquarters, so in one sense, it's the most important building you have. From it you oversee and manage everything that happens on your island. Upgrades to the Administrative Building allow you to hire more staff."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref14\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0098",
+        "en": "Why should I hire staff?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0130",
+        "en": "Your employees are your human resources. They work in buildings, maintain facilities, and provide services to tourists to make sure that their stay on your island is memorable and pleasant. Every building requires a certain amount of staff to operate, and the more buildings you plan to have, the more staff you need."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref15\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0099",
+        "en": "What is electricity for?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0131",
+        "en": "Electricity provides the energy to power buildings. Each building consumes a certain amount of energy. In order to increase power output, you can build Windmills, Energy Generators, and Solar Power Plants"
+      },
+      {
+        "type": "raw",
+        "val": "\n<img src=\"../build_normal.png\" align=\"left\"/><img src=\"../tab3_active.png\" align=\"right\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0132",
+        "en": "(tap Build in the left lower corner, and then navigate to the third tab, Facilities, to find them)."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref16\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0100",
+        "en": "How do I level up?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0133",
+        "en": "Build, repair, and upgrade buildings; buy decorations; and collect profit. Eventually you will level up."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref17\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0101",
+        "en": "How do I earn gold piastres?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0134",
+        "en": "You can buy gold piastres"
+      },
+      {
+        "type": "raw",
+        "val": " <img src=\"../piastrSmall.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0135",
+        "en": "in the Store. Tap Add in the upper part of the screen and enter the amount you want."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref18\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0102",
+        "en": "How do I start a new game?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n<img src=\"../shop_normal.png\" align=\"right\"/>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0136",
+        "en": "Tap the star button and choose New Game. Please note that all your current progress will be lost!"
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n\n<br>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0137",
+        "en": "The Island and Its Visitors"
+      },
+      {
+        "type": "raw",
+        "val": "</b></p>\n\n<a name=\"ref21\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0103",
+        "en": "There is a pier on the island. What is it for?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0138",
+        "en": "Ships regularly come to your island and dock at the pier. These ships bring new tourists and take away those whose vacation has come to an end."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref22\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0104",
+        "en": "What do the red buoys in the ocean mean?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0139",
+        "en": "The buoys mark the area where the tourists can swim. No one is allowed to swim past the buoys."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref23\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0105",
+        "en": "How can I increase the swim area?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n<img src=\"../build_normal.png\" align=\"left\"/><img src=\"../tab5_active.png\" align=\"right\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0140",
+        "en": "Tap Build and open the fifth tab. You can then choose from several options (shown as squares with water and a buoy) to improve the swim area."
+      },
+      {
+        "type": "raw",
+        "val": "<br/><img src=\"../buy_water_zone_left.png\"/><img src=\"../buy_water_zone_right.png\"/>\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref24\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0106",
+        "en": "How can I get more territory to build on?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n<img src=\"../build_normal.png\" align=\"left\"/><img src=\"../tab5_active.png\" align=\"right\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0141",
+        "en": "Tap Build and navigate to the fifth tab. You can then choose from several options (shown as squares with grass and a section of fence) to increase your available territory and develop your resort further. The arrow in the square indicates the direction of the expansion."
+      },
+      {
+        "type": "raw",
+        "val": "<br/><img src=\"../buy_zone_left.png\"/><img src=\"../buy_zone_down.png\"/><img src=\"../buy_zone_right.png\"/>\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref25\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0142",
+        "en": "Where can tourists go on the island?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0143",
+        "en": "Tourists can go along roads or take walks on the beach."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n\n\n<br>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0144",
+        "en": "Buildings and Decorations"
+      },
+      {
+        "type": "raw",
+        "val": "</b>\n</p>\n\n<a name=\"ref31\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0145",
+        "en": "How do I build?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n<img src=\"../build_normal.png\" align=\"left\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0146",
+        "en": "Tap the big Build button in the lower left corner. Choose a building you want to build and place it on the map. Each building takes a certain amount of time to build. Note that the building's entrance must always face a road."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref32\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0109",
+        "en": "When I try to build something, I get a message that I don't have enough staff. How do I hire staff?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0147",
+        "en": "Upgrade the Administrative Building to hire more staff."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref33\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0110",
+        "en": "What's the right way to build a road? Why can't I build one?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n<img src=\"../road_normal.png\" align=\"left\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0148",
+        "en": "Tap the button with a road section on it in the bottom menu, then choose a starting point.\nTo complete construction, connect the new road to an existing stretch of road on your island."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref34\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0111",
+        "en": "Can I put buildings anywhere?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0149",
+        "en": "Yes, as long as the building is next to a road in an obstacle-free area. When you select where to put a building, suitable locations will be highlighted in green. Note that the building's entrance must always face a road."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref35\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0112",
+        "en": "How do I get rid of obstacles and clutter?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n<img src=\"../destroy_normal.png\" align=\"left\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0150",
+        "en": "Tap the button with a tractor on it (right next to the Road button) and choose which objects you would like to remove. The selected objects will become transparent, and the cost of the work will appear at the bottom of the screen. If everything looks fine, tap the green circle to confirm and begin work. Otherwise, tap the red circle."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref36\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0113",
+        "en": "A monkey wrench and hammer icon has appeared over a building. What does that mean?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0151",
+        "en": "It means that the building needs work to continue functioning. It won't bring you any profit until you repair it."
+      },
+      {
+        "type": "raw",
+        "val": " <img src=\"../building_repair_normal.png\" align=\"left\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0152",
+        "en": "To repair the building, tap on it and select Repair."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref37\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0114",
+        "en": "Why should I upgrade buildings?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0153",
+        "en": "Upgraded buildings bring in more profit. You can upgrade a building multiple times."
+      },
+      {
+        "type": "raw",
+        "val": " <img src=\"../building_improve_normal.png\" align=\"left\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0154",
+        "en": "Tap on the building you want to upgrade, then tap Upgrade."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref38\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0115",
+        "en": "Why would I need to demolish anything?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0155",
+        "en": "As you develop your island and progress through the game, more advanced and impressive-looking buildings become available to you. You may decide to demolish older buildings to make room for new ones. Note that demolishing a building is not instantaneous; it takes time."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref39\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0116",
+        "en": "What types of buildings can I build?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0156",
+        "en": "All buildings are divided into three categories according to their function:"
+      },
+      {
+        "type": "raw",
+        "val": "<ul>\n\t<li>"
+      },
+      {
+        "type": "slot",
+        "id": "H0157",
+        "en": "Commercial buildings, such as hotels, shops, museums, and restaurants, are primarily sources of income. Some buildings have a high Luxury rating; these elite buildings generate especially high profits and give your island a unique and impressive appearance."
+      },
+      {
+        "type": "raw",
+        "val": "</li>\n\t<li>"
+      },
+      {
+        "type": "slot",
+        "id": "H0158",
+        "en": "Service facilities, or non-commercial buildings, provide essentials like electricity and ensure your resort's ongoing operation."
+      },
+      {
+        "type": "raw",
+        "val": "</li>\n\t<li>"
+      },
+      {
+        "type": "slot",
+        "id": "H0159",
+        "en": "Decorations, such as alleys, parks, gardens, trees, flower beds, and other landscaping elements serve an aesthetic purpose. Use them to give your resort a unique appearance and special atmosphere, and make it a truly unforgettable tropical paradise!"
+      },
+      {
+        "type": "raw",
+        "val": "</li>\n</ul>\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref310\"></a>\n<p><b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0117",
+        "en": "How do I move buildings?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n<img src=\"../building_remove_normal.png\" align=\"left\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0160",
+        "en": "Before you can move a building, you have to clear its new location of obstacles and make sure the building's entrance will be on a road. Select a building you want to move and tap Move in the menu, then drag it to its new location. Note that you can rotate the building before you set it down."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<br>\n<a name=\"ref41\"></a>\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0118",
+        "en": "What are journeys?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0161",
+        "en": "You can go on journeys to unexplored parts of your island. Each journey is an exciting adventure, and adventures mean great fun and amazing rewards of great riches and untold treasures!"
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0162",
+        "en": "Go back"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref42\"></a>\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0163",
+        "en": "How do I go on a journey?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0164",
+        "en": "To go on journeys, you need to open the Expedition Center, which is on the beach to the right of the pier. The center requires equipment and funding, so you need to take care of that first."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n<div class=\"center_image_container\">\n\t<img src=\"../expeditionary_center_atlas.png\"/>\n</div>\n<br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0165",
+        "en": "A successful journey requires careful preparation. Select your destination, assemble a skilled team, and map out your route. Then the riches and treasure are practically already yours!"
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0162",
+        "en": "Go back"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\n</p>\n\n<a name=\"ref43\"></a>\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0120",
+        "en": "What is the difference between locations?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0166",
+        "en": "You can choose from several destinations in the Expedition Center: the forest, the valley, the mountains, and the cave. They differ in terms of the difficulty and duration of the journey. The more difficult a location is to explore, the more likely you are to find great treasure there. Each expedition requires at least one explorer with location-specific training and experience."
+      },
+      {
+        "type": "raw",
+        "val": "\n<div class=\"center_image_container\">\n\t<img src=\"../icon_expedition_forest.png\"/>\n\t<img src=\"../icon_expedition_valley.png\"/>\n\t<img src=\"../icon_expedition_mountains.png\"/>\n\t<img src=\"../icon_expedition_cave.png\"/>\n</div>\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref44\"></a>\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0121",
+        "en": "What is the difference between travelers?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0167",
+        "en": "Travelers differ in terms of their experience and ability to find treasure. Some travelers have had training that makes them particularly qualified to explore a certain location, and an expedition should employ at least one location-specific traveler. If such a specialist has been hired and is available, they will be added to the team automatically. You can choose the rest of the team manually. It costs more money to hire a seasoned explorer than a regular traveler, but their experience may be crucial to the expedition's success. If you want to find chests with the greater treasures, don't skimp on hiring a competent crew! Employ the best professionals and send them to challenging locations where they can show their full worth."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref45\"></a>\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0122",
+        "en": "How do I map out an expedition route?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0168",
+        "en": "After you have assembled your team, you need to map out an efficient route that will take the expedition from the entrance (on the left) to the exit (on the right). The quicker you do it, the less time the journey will take. You can spend a gold piastre and have the perfect route mapped out for you automatically. This way, the journey takes the shortest possible time."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref46\"></a>\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0123",
+        "en": "What does \"repeat the expedition\" mean?"
+      },
+      {
+        "type": "raw",
+        "val": "</b><br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0169",
+        "en": "Once an expedition returns from a journey, you can send the same team along the same route again, saving time and money. In order to do that, you need to purchase special certificates in the store or in the repeats menu. The number of times you can send an expedition on a repeat journey depends on the type of the certificate you buy."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/>\n<div class=\"center_image_container\">\n\t<img src=\"../expedition_cert_1.png\"/>\n\t<img src=\"../expedition_cert_2.png\"/>\n\t<img src=\"../expedition_cert_3.png\"/>\n</div>\n<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0126",
+        "en": "To top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n</body>\n</html>"
+      }
+    ]
+  },
+  "minigameQuest_faq.html": {
+    "bom": true,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n    <head>\n        <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n        <style>\n            body { background-color:#FDF2C3; color:#753600; font-family:Arial; font-size: 12pt; }\n            a { color:#c24300; }\n            .center_image_container {\n                text-align: center;\n            }\n        </style>\n    </head>\n    <body>\n        \n        <p>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0170",
+        "en": "Will you just look at them! What are they doing there on the shore?"
+      },
+      {
+        "type": "raw",
+        "val": "\n        <br>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0171",
+        "en": "Let's try to get them back to the sea. The easiest way to do that would be to link the creatures\n        of the same kind in a chain. Just drag your finger over them like this:"
+      },
+      {
+        "type": "raw",
+        "val": "\n        \n        </p>\n        \n        <div class=\"center_image_container\">\n            <img src=\"../perm_minigame.png\"/>\n        </div>\n        \n        <p>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0172",
+        "en": "But remember, they must be adjacent to each other for this to work."
+      },
+      {
+        "type": "raw",
+        "val": "\n        <br><br>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0173",
+        "en": "If you manage to build a sufficiently long chain, you get a bonus. You will see it in the bottom\n        right corner of the cell."
+      },
+      {
+        "type": "raw",
+        "val": "\n        <br>\n        </p>\n        \n        <div class=\"center_image_container\">\n            <img src=\"../perm_minigame_bonus_1.png\"/>\n        </div>\n        <p>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0174",
+        "en": "Include this bonus in the chain and get twice the points!"
+      },
+      {
+        "type": "raw",
+        "val": "\n        \n        </p>\n        \n        <div class=\"center_image_container\">\n            <img src=\"../perm_minigame_bonus_2.png\"/>\n        </div>\n        <p>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0175",
+        "en": "Activate the bonus and get an extra move."
+      },
+      {
+        "type": "raw",
+        "val": "\n        \n        </p>\n        \n        <div class=\"center_image_container\">\n            <img src=\"../perm_minigame_bonus_3.png\"/>\n        </div>\n        <p>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0176",
+        "en": "Here's another type of bonus; it returns all sea creatures of the same kind to the sea."
+      },
+      {
+        "type": "raw",
+        "val": "\n        <br><br>\n        \n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0177",
+        "en": "And remember, the longer the chain, the more points you get."
+      },
+      {
+        "type": "raw",
+        "val": "\n        <br>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0178",
+        "en": "Go on, and set a record or twenty!"
+      },
+      {
+        "type": "raw",
+        "val": "\n        \n        </p>\n        \n    </body>\n</html>"
+      }
+    ]
+  },
+  "minigame_permanent_faq.html": {
+    "bom": false,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n\t<head>\n\t\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n\t\t<style>\n\t\t\tbody { background-color:transparent; color:#753600; font-family:Arial; font-size: 12pt; }\n\t\t\ta { color:#c24300; }\n\t\t\t.center_image_container {\n\t\t\t\ttext-align: center;\n\t\t\t}\n\t\t</style>\n\t</head>\n\t<body>\n\t\t\n\t\t<a name=\"top\"></a>\n\t\t\n\t\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0179",
+        "en": "Welcome to The Beach mini game!"
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br/>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0180",
+        "en": "The sea washes a lot of trash ashore, but sometimes you can find real treasure among the garbage. Below you’ll find information on how to properly organize a search."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t</p>\n\t\t<a href=\"#ref11\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0181",
+        "en": "How do I play the mini game?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t<a href=\"#ref12\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0182",
+        "en": "What are bonuses for?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t<a href=\"#ref13\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0183",
+        "en": "How do I use assistants?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t<a href=\"#ref14\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0184",
+        "en": "How do I use boosters?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t<a href=\"#ref15\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0185",
+        "en": "What does the gamepad icon mean?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t<a href=\"#ref16\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0186",
+        "en": "What is energy?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t<a href=\"#ref17\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0187",
+        "en": "What is the purpose of rating?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t<a href=\"#ref18\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0188",
+        "en": "What are ranks?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t<a href=\"#ref19\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0189",
+        "en": "How do I acquire more points?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n\t\t</br>\n\t\t\n\t\t\n\t\t<a name=\"ref11\"></a>\n\t\t\n\t\t<p>\n\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0181",
+        "en": "How do I play the mini game?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\t\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0190",
+        "en": "Take a look at this! What are all these guys doing on the shore?"
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0191",
+        "en": "Let’s try and send them back to the sea! The simplest way to do it would be to group creatures of the same kind together. Just slide your finger across them like this:"
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\n\t\t</p>\n\t\t\n\t\t<div class=\"center_image_container\">\n\t\t\t<img src=\"../perm_minigame.png\"/>\n\t\t</div>\n\t\t\n\t\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0192",
+        "en": "Remember, that creatures in the chain need to be adjacent to each other vertically, horizontally or diagonally."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t<br><br>\n\t\t\n\t\t<a name=\"ref12\"></a>\n\t\t<p>\n\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0182",
+        "en": "What are bonuses for?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0193",
+        "en": "If you manage to make the chain long enough, bonuses will appear on the game screen. You can see them in the lower right hand corner."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br>\n\t\t</p>\n\t\t\n\t\t<div class=\"center_image_container\">\n\t\t\t<img src=\"../perm_minigame_bonus_1.png\"/>\n\t\t</div>\n\t\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0194",
+        "en": "If this bonus is in your chain, you’ll get double the points for it."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\n\t\t</p>\n\t\t\n\t\t<div class=\"center_image_container\">\n\t\t\t<img src=\"../perm_minigame_bonus_2.png\"/>\n\t\t</div>\n\t\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0195",
+        "en": "Activating this bonus will give you an additional turn."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t\n\t\t</p>\n\t\t\n\t\t<div class=\"center_image_container\">\n\t\t\t<img src=\"../perm_minigame_bonus_3.png\"/>\n\t\t</div>\n\t\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0196",
+        "en": "And this one will remove one kind of sea creatures from the game screen. Be careful, though, because it will remove the attached bonuses along with the creatures."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t</p>\n\t\t\n\t\t<a name=\"ref13\"></a>\n\t\t\n\t\t<p>\n\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0183",
+        "en": "How do I use assistants?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0197",
+        "en": "Not all sea creatures are willing to lie on the shore and wait for the tide to come in or for a tourist to walk by. Some of them are taking matters into their own fins! If you feel a challenge is too hard, find them!"
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br>\n\t\t\n\t\t<div class=\"center_image_container\">\n\t\t\t<img src=\"../shrimp.png\"/>\n\t\t\t<img src=\"../fugu_fish.png\"/>\n\t\t\t<img src=\"../goldfish.png\"/>\n\t\t</div>\n\t\t</p>\n\t\t\n\t\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0198",
+        "en": "It’s simple: just tap the creature whose assistance you want, and then tap the desired slot."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0199",
+        "en": "Don't have an assistant? Not to worry. Just tap its icon or visit the shop."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0200",
+        "en": "Don't know what each assistant does? Find out by tapping the information button and reading the description!"
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t</p>\n\t\t\n\t\t<a name=\"ref14\"></a>\n\t\t\n\t\t<p>\n\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0184",
+        "en": "How do I use boosters?"
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t</b></br>\n\t\t<div class=\"center_image_container\">\n\t\t\t<img src=\"../safety_ring.png\"/>\n\t\t\t<img src=\"../gold_compass.png\"/>\n\t\t\t<img src=\"../fishing_line.png\"/>\n\t\t</div>\n\t\t</p>\n\t\t\n\t\t<p>"
+      },
+      {
+        "type": "slot",
+        "id": "H0201",
+        "en": "It’s important to prepare well before difficult games. Choose one or several boosters, and they will be used in the next game."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0202",
+        "en": "Don’t know how a certain booster works? Tap the information button next to it."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t</p>\n\t\t\n\t\t<a name=\"ref15\"></a>\n\t\t\n\t\t<p>\n\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0185",
+        "en": "What does the gamepad icon mean?"
+      },
+      {
+        "type": "raw",
+        "val": "</b>\n\t\t</br>\n\t\t<img src=\"../joystick_progressbar_bg.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0203",
+        "en": "The more you play, the more difficult the game becomes. If at some point you feel that the game is unbeatable, just wait while the gamepad icon turns grey and the difficulty level drops down. Wait long enough, and the difficulty will return to its lowest level."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0204",
+        "en": "But keep in mind that in order to get the best mini game rewards, you’ll need to play on high difficulty levels. The gamepad icon will fill up and the difficulty level will increase every time you win."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t</p>\n\t\t\n\t\t<a name=\"ref16\"></a>\n\t\t\n\t\t<p>\n\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0186",
+        "en": "What is energy?"
+      },
+      {
+        "type": "raw",
+        "val": "</b>\n\t\t<br/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0205",
+        "en": "Even the toughest players need to rest sometimes. Every mini game consumes some energy, and when you’re out of it, you’ll need to take a break. Of course, you can always instantly replenish your energy by spending piasters."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t</p>\n\t\t<a name=\"ref17\"></a>\n\t\t\n\t\t<p>\n\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0187",
+        "en": "What is the purpose of rating?"
+      },
+      {
+        "type": "raw",
+        "val": "</b>\n\t\t<br/>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0206",
+        "en": "By winning mini games and gaining points, you receive rating as your reward, which can be used for several things:"
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br/>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0207",
+        "en": "- Completing daily quests."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0208",
+        "en": "- Forming the top players list. Depending on your place on the list, you'll receive a unique reward at the end of the rating week."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0209",
+        "en": "Tap the Rating button to find out about your daily rating and possible reward."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<div class=\"center_image_container\">\n\t\t\t<img src=\"../pvp_rating.png\"/>\n\t\t</div><br/>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0210",
+        "en": "Note: when the rating week is not active, you can check the ratings of the previous week’s winners."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0211",
+        "en": "- Rating points are also needed to achieve new ranks."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t</p>\n\t\t<a name=\"ref18\"></a>\n\t\t\n\t\t<p>\n\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0188",
+        "en": "What are ranks?"
+      },
+      {
+        "type": "raw",
+        "val": "</b>\n\t\t<br/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0212",
+        "en": "Ranks are titles given to players. There are a total of nine rankings from novice to ace."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0213",
+        "en": "At first, it’s enough to play the mini game in order to advance in rank. The top three titles, however, are given only to a limited number of players. To reach these ranks, you need to acquire more rating points than your opponents."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0214",
+        "en": "Players in the top three ranks, from expert to ace, receive a daily reward. New rewards are not given out until the previous one has been claimed."
+      },
+      {
+        "type": "raw",
+        "val": "<br/><br/>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0215",
+        "en": "List of ranks, required rating, and maximum number of players"
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<img src=\"../minigame_rank_1.png\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0216",
+        "en": "Novice — this title is awarded to players with less than 240 rating points."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<img src=\"../minigame_rank_2.png\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0217",
+        "en": "Apprentice — this title is awarded to players with more than 240 rating points."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<img src=\"../minigame_rank_3.png\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0218",
+        "en": "Amateur — this title is awarded to players with more than 960 rating points."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<img src=\"../minigame_rank_4.png\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0219",
+        "en": "Enthusiast — this title is awarded to players with more than 3120 rating points."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<img src=\"../minigame_rank_5.png\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0220",
+        "en": "Skilled — this title is awarded to players with more than 7920 rating points."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<img src=\"../minigame_rank_6.png\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0221",
+        "en": "Specialist — this title is awarded to players with more than 16320 rating points."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<img src=\"../minigame_rank_7.png\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0222",
+        "en": "Expert — this title is awarded to players with more than 28320 rating points (only 140 players can have this rank at once)."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<img src=\"../minigame_rank_8.png\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0223",
+        "en": "Master — this title is awarded to players with more than 46800 rating points (only 55 players can have this rank at once)."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<img src=\"../minigame_rank_9.png\"/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0224",
+        "en": "Ace — this title is awarded to players with more than 75600 rating points (only 5 players can have this rank at once)."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t\n\t\t<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t\t</p>\n\t\t<a name=\"ref19\"></a>\n\t\t\n\t\t<p>\n\t\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0189",
+        "en": "How do I acquire more points?"
+      },
+      {
+        "type": "raw",
+        "val": "</b>\n\t\t<br/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0225",
+        "en": "At first, the mini game might seem difficult, but it gets much easier once you've learned some tricks!"
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t<ul>\n\t  <li>"
+      },
+      {
+        "type": "slot",
+        "id": "H0226",
+        "en": "Your success depends on the length of the chains of creatures you select. Two small chains are always worse than one long chain. Sometimes it's wise to remove some smaller chains in order to link a big one. One good chain, especially if it has multiplier bonuses, can easily bring you half the points in the game."
+      },
+      {
+        "type": "raw",
+        "val": "</li>\n\t  <li>"
+      },
+      {
+        "type": "slot",
+        "id": "H0227",
+        "en": "Don’t hesitate to use assistants!"
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t  "
+      },
+      {
+        "type": "slot",
+        "id": "H0228",
+        "en": "- The prawn can activate the bonus you need. You can get an additional turn or remove a certain type of creatures from the game screen. Also, sometimes a single shell can prevent you from creating an awesomely long chain. The prawn might save the day in this situation!"
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t  "
+      },
+      {
+        "type": "slot",
+        "id": "H0229",
+        "en": "- The pufferfish can activate several bonuses at once. Be careful though, it can wreak havoc on the game screen."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t  "
+      },
+      {
+        "type": "slot",
+        "id": "H0230",
+        "en": "- The goldfish might seem useless if you don't know how to use it correctly. First of all, if you have a long chain ready, use this assistant, and you might get a multiplier. That will certainly help! Secondly, the goldfish is extremely useful when paired with the pufferfish: at times their duo can instantly clear the game screen of all unwanted sea creatures."
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t  </li>\n\t  <li>"
+      },
+      {
+        "type": "slot",
+        "id": "H0231",
+        "en": "What do you do if there are only short chains on the screen? This button will help you:"
+      },
+      {
+        "type": "raw",
+        "val": "<br/>\n\t\t  <div class=\"center_image_container\">\n\t  \t\t<img src=\"../corner_refresh.png\"/>\n\t\t  </div><br/>\n\t\t  "
+      },
+      {
+        "type": "slot",
+        "id": "H0232",
+        "en": "Once per game, the button will fully refresh the game screen for free. But remember that all the bonuses will be removed along with the sea creatures. It's best to use it at the very start of the game."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t  <br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t  </li>\n\t\t</ul>\n\t\t</p>\n\t\t\n\t</body>\n</html>"
+      }
+    ]
+  },
+  "preloader.html": {
+    "bom": false,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n<head>\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n\t<style>\n\t\tbody {\n\t\t\tbackground-color: transparent;\n\t\t\tcolor: #A40C09;\n\t\t\tfont-family: Arial;\n\t\t\tfont-size: 14px;\n\t\t\ttext-align: justify;\n\t\t}\n\t\ta {\n\t\t\tcolor:#000066;\n\t\t}\n\t\t.icon {\n\t\t\theight: 18px;\n\t\t}\n\t</style>\n</head>\n\n<body>\n\n<table width=\"100%\" height=\"100%\" cellpadding=0 cellspacing=0 border=0>\n<tr>\n\t<td valign=\"middle\">\n\t\t<h3 style=\"text-align:center\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0233",
+        "en": "Please wait while page is loading..."
+      },
+      {
+        "type": "raw",
+        "val": "</h3>\n\t</td>\n</tr>\n</table>\n\n<body>\n</html>"
+      }
+    ]
+  },
+  "pvp_faq.html": {
+    "bom": false,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n<style>\nbody { background-color:transparent; color:#753600; font-family:Arial; font-size: 12pt;  }\na { color:#c24300; }\n.center_image_container {\n\ttext-align: center;\n}\n</style>\n</head>\n<body>\n\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0234",
+        "en": "<a name=\"top\">\n\n<a href=\"#ref11\">How to initiate a fight?</a>"
+      },
+      {
+        "type": "raw",
+        "val": "</br>\n<a href=\"#ref12\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0032",
+        "en": "How to fight?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref13\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0235",
+        "en": "How to win?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref14\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0236",
+        "en": "How is your award determined?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref15\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0237",
+        "en": "What do you need glory points for?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n</br>\n\n<p>\n\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0238",
+        "en": "There's now an excellent opportunity to test your mettle and your abilities in an arena competition."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t<br/>\n\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0239",
+        "en": "Try your strength! Challenge other players and win unique prizes."
+      },
+      {
+        "type": "raw",
+        "val": "\n</p>\n<a name=\"ref11\"></a>\n<p>\n\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0240",
+        "en": "How to initiate a fight?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0241",
+        "en": "Before you can take part in the competition, you must build an Arena. Inside it you can check out the Wall of Champions, the list of awards, and sign up for the fight."
+      },
+      {
+        "type": "raw",
+        "val": "\n\n\t<div class=\"center_image_container\">\n\t\t<img src=\"../pvp_arena.png\"/>\n\t</div>\n\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0242",
+        "en": "You will need willpower to start the fight. You can replenish your willpower by tapping on the Swords icon or by waiting a little."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t</p>\n\n\t<div class=\"center_image_container\">\n\t\t<img src=\"../willpower.png\"/>\n\t</div>\n\n\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0243",
+        "en": "After you press To the Fight button, a suitable rival will be found for you. It may take some time, so don't close the game."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t</p>\n\n\t<div class=\"center_image_container\">\n\t\t<img src=\"../pvp_battle.png\"/>\n\t</div>\n\n\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0244",
+        "en": "Once everybody has been matched up, the fight starts! You'll be forwarded to the Fights window, or a status message will be displayed to you."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t</p>\n\t\n</p>\n\n<a name=\"ref12\"></a>\n<p>\n\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0032",
+        "en": "How to fight?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\t\t\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0245",
+        "en": "You will need weapons to fight with:"
+      },
+      {
+        "type": "raw",
+        "val": "\n\n\t<div class=\"center_image_container\">\n\t\t<img src=\"../pvp_ice_sword.png\"/>\n\t\t<img src=\"../pvp_snow_cannon.png\"/>\n\t\t<img src=\"../pvp_snowgun.png\"/>\n\t</div>\n\n\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0246",
+        "en": "You can trade with tourists to get one or buy it directly in the Fights window."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t</p>\n</p>\n\n<a name=\"ref13\"></a>\n<p>\n\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0235",
+        "en": "How to win?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0247",
+        "en": "You win if your rival's Energy Bar is depleted before yours."
+      },
+      {
+        "type": "raw",
+        "val": "\n\n\t<div class=\"center_image_container\">\n\t\t<img src=\"../pvp_energy.png\"/>\n\t</div>\n\t\n\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0248",
+        "en": "Try to use all available weapons right after they finish recharging."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t</p>\n</p>\n\n<a name=\"ref14\"></a>\n<p>\n\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0236",
+        "en": "How is your award determined?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\n\t<div class=\"center_image_container\">\n\t\t<img src=\"../pvp_chest_bronze.png\"/>\n\t\t<img src=\"../pvp_chest_silver.png\"/>\n\t\t<img src=\"../pvp_chest_gold.png\"/>\n\t</div>\n\n\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0249",
+        "en": "If you win, you will get a unique chest, money, experience and glory points."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t</br>"
+      },
+      {
+        "type": "slot",
+        "id": "H0250",
+        "en": "The arena competition is a collective effort, and your award is determined by how actively you participate and how high you score. Go to the Arena and tap the Awards button to get a detailed list of what you can win."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t</p>\n\n\t<div class=\"center_image_container\">\n\t\t<img src=\"../pvp_award.png\"/>\n\t</div>\n\n\t<p>\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0251",
+        "en": "Try to win before the time's up. If you run out of time, both sides lose."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t</br>"
+      },
+      {
+        "type": "slot",
+        "id": "H0252",
+        "en": "Don't be upset if you run out of time – it happens to the best of us. You will still get a prize for the damage dealt."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n\t</p>\n</p>\n\n<a name=\"ref15\"></a>\n<p>\n\t<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0237",
+        "en": "What do you need glory points for?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\t\n\t\t"
+      },
+      {
+        "type": "slot",
+        "id": "H0253",
+        "en": "Your accumulated glory points determine how high relative to other players you place on the Wall of Champions, and your place in turn determines the unique award you will get once the event is completed."
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\t</br>"
+      },
+      {
+        "type": "slot",
+        "id": "H0254",
+        "en": "Go to the Arena and tap on Score to check your score and possible award."
+      },
+      {
+        "type": "raw",
+        "val": "\n\n\t<div class=\"center_image_container\">\n\t\t<img src=\"../pvp_rating.png\"/>\n\t</div>\n\n\t<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n</body>\n</html>"
+      }
+    ]
+  },
+  "pvp_permanent_faq.html": {
+    "bom": false,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n<style>\nbody { background-color:transparent; color:#753600; font-family:Arial; font-size: 12pt;  }\na { color:#c24300; }\n.center_image_container {\n\ttext-align: center;\n}\n</style>\n</head>\n<body>\n\n<a name=\"top\"></a>\n\n<p>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0255",
+        "en": "You now have a fantastic opportunity to participate in the Merry Battles in the Coliseum!"
+      },
+      {
+        "type": "raw",
+        "val": "\n\n<br/>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0256",
+        "en": "Test your mettle! Battle other players to win unique prizes."
+      },
+      {
+        "type": "raw",
+        "val": "\n</p>\n<a href=\"#ref11\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0257",
+        "en": "How can I get started?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref12\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0258",
+        "en": "How do I fight?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref13\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0259",
+        "en": "What kinds of weapons are there?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref14\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0260",
+        "en": "How do I select an enemy or ally?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref15\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0261",
+        "en": "What is effectiveness?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref16\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0262",
+        "en": "How do I find out how much health my opponent or ally has left?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref17\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0263",
+        "en": "What can I find out about a player from their avatar?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref18\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0264",
+        "en": "What happens if I run out of health?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref19\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0265",
+        "en": "What is the decisive blow?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref20\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0266",
+        "en": "How do I win?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref21\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0267",
+        "en": "How are rewards calculated?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref22\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0268",
+        "en": "Why do I need glory points?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref23\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0269",
+        "en": "What is a medal?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n<a href=\"#ref24\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0188",
+        "en": "What are ranks?"
+      },
+      {
+        "type": "raw",
+        "val": "</a></br>\n</br>\n\n\n<a name=\"ref11\"></a>\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0257",
+        "en": "How can I get started?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0270",
+        "en": "To participate in the battles you need to build the Coliseum. Inside you'll find more\ninformation on player ratings, available rewards, and how to get started."
+      },
+      {
+        "type": "raw",
+        "val": "\n</p>\n\n<div class=\"center_image_container\">\n\t<img src=\"../pvp_colosseum.png\"/>\n</div>\n<p>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0271",
+        "en": "To begin a battle you will need willpower, which you can top up by clicking on the icon with\nthe swords or by waiting for it to fill up on its own."
+      },
+      {
+        "type": "raw",
+        "val": "\n</p>\n\n<div class=\"center_image_container\">\n\t<img src=\"../willpower.png\"/>\n</div>\n\n<p>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0272",
+        "en": "Click \"Join the battle!\" to begin participant selection. That can take some time, so don't\nget out of the game."
+      },
+      {
+        "type": "raw",
+        "val": "\n</p>\n\n<div class=\"center_image_container\">\n\t<img src=\"../pvp_battle.png\"/>\n</div>\n\n<p>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0273",
+        "en": "When all the participants have been selected, you will be taken to the battle window, or you\nwill get a system message."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n</p>\n\n<a name=\"ref12\"></a>\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0258",
+        "en": "How do I fight?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0274",
+        "en": "You will need to be armed with a weapon:"
+      },
+      {
+        "type": "raw",
+        "val": "\n</p>\n\n<div class=\"center_image_container\">\n\t<img src=\"../pvp_perm_watergun.png\"/>\n\t<img src=\"../pvp_perm_bumerang.png\"/>\n\t<img src=\"../pvp_perm_seastar.png\"/>\n\t<img src=\"../pvp_perm_jellyfish.png\"/>\n</div>\n\n<p>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0275",
+        "en": "You can barter with tourists to get one or buy one in the battle window.\nTo strike, choose a weapon and tap Use. Note that weapons take time to reload. More\nexpensive weapons inflict more damage."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n<a name=\"ref13\"></a>\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0259",
+        "en": "What kinds of weapons are there?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0276",
+        "en": "Weapons are divided into two categories: Attack and Special. In the Attack section, you will\nfind weapons that deal damage. In the Special section, there are weapons that restore health or\nimpose effects on their targets."
+      },
+      {
+        "type": "raw",
+        "val": "\n\n</p>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0277",
+        "en": "Health Restorers:"
+      },
+      {
+        "type": "raw",
+        "val": "\n\n<div class=\"center_image_container\">\n\t<img src=\"../pvp_new_marshmallows.png\"/>\n\t<img src=\"../pvp_new_cheesecake.png\"/>\n\t<img src=\"../pvp_new_eden.png\"/>\n\t<img src=\"../pvp_new_coconut.png\"/>\n</div>\n</br>"
+      },
+      {
+        "type": "slot",
+        "id": "H0278",
+        "en": "Effect Weapons:"
+      },
+      {
+        "type": "raw",
+        "val": "\n\n<div class=\"center_image_container\">\n\t<img src=\"../pvp_new_dessert.png\"/>\n\t<img src=\"../pvp_new_turtle.png\"/>\n\t<img src=\"../pvp_new_hurricane.png\"/>\n\t<img src=\"../pvp_new_banana.png\"/>\n\t<img src=\"../pvp_new_hourglass.png\"/>\n</div>\n<br/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0279",
+        "en": "<a href=\"#top\">Back to Top</a>\n\n<a name=\"ref14\"></a>"
+      },
+      {
+        "type": "raw",
+        "val": "\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0260",
+        "en": "How do I select an enemy or ally?"
+      },
+      {
+        "type": "raw",
+        "val": "\n\t\n</b></br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0280",
+        "en": "To select an enemy or ally, tap on their name in the corresponding list. A frame will appear\naround the target when you have selected it. At the beginning of a battle you and the first\nenemy on the list are selected by default."
+      },
+      {
+        "type": "raw",
+        "val": "\n\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref15\"></a>\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0261",
+        "en": "What is effectiveness?"
+      },
+      {
+        "type": "raw",
+        "val": " </b>\n</br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0281",
+        "en": "Effectiveness is an indicator of all the useful actions which the player takes in battle. It\nfactors in damage dealt, healing done, and positive and negative effects."
+      },
+      {
+        "type": "raw",
+        "val": "\n</p>\n\n<div class=\"center_image_container\">\n\t<img src=\"../icon_efficiency.png\"/>\n</div>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0282",
+        "en": "The leader of each team is determined by their effectiveness."
+      },
+      {
+        "type": "raw",
+        "val": "\n\n<br/>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0283",
+        "en": "<a href=\"#top\">Back to Top</a>\n\n<a name=\"ref16\"></a>"
+      },
+      {
+        "type": "raw",
+        "val": "\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0262",
+        "en": "How do I find out how much health my opponent or ally has left?"
+      },
+      {
+        "type": "raw",
+        "val": " </b>\n<br/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0284",
+        "en": "The health of opponents and allies is shown on a bar under their names on the list of\nplayers. The smaller the bar, the less health left. To see the precise numerical value, just\nselect a player and their health will be shown under their avatar."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/>\n<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n<a name=\"ref17\"></a>\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0263",
+        "en": "What can I find out about a player from their avatar?"
+      },
+      {
+        "type": "raw",
+        "val": " </b>\n<br/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0285",
+        "en": "When you select a player, their avatar will appear above the list along with other\ninformation: a rank symbol, name, effectiveness, number of decisive blows, and effect icons."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/>\n<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n<a name=\"ref18\"></a>\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0264",
+        "en": "What happens if I run out of health?"
+      },
+      {
+        "type": "raw",
+        "val": " </b>\n<br/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0286",
+        "en": "If your health reaches 0, then you will be out of battle, and unable to use any weapons\nuntil the battle is over. You can still select players and see how the battle goes."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/>\n<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n<a name=\"ref19\"></a>\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0265",
+        "en": "What is the decisive blow?"
+      },
+      {
+        "type": "raw",
+        "val": "\n</b>\n<br/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0287",
+        "en": "The decisive blow is the final one against an enemy, after which they leave the battle.\nEvery decisive blow you do in a battle adds to your effectiveness. The number of decisive blows\na player deals in a battle is shown near their effectiveness on their avatar."
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/>\n<a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n<a name=\"ref20\"></a>\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0266",
+        "en": "How do I win?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0288",
+        "en": "You win by reducing all your enemies' health to zero first."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>"
+      },
+      {
+        "type": "slot",
+        "id": "H0289",
+        "en": "Try to use all your weapons just after they are recharged."
+      },
+      {
+        "type": "raw",
+        "val": "\n\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n\n<a name=\"ref21\"></a>\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0267",
+        "en": "How are rewards calculated?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\n<div class=\"center_image_container\">\n\t<img src=\"../pvp_chest_bronze.png\"/>\n\t<img src=\"../pvp_chest_silver.png\"/>\n\t<img src=\"../pvp_chest_gold.png\"/>\n</div>\n\n<p>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0290",
+        "en": "Winning gets you a unique chest, money, experience, glory points, and medals."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>"
+      },
+      {
+        "type": "slot",
+        "id": "H0291",
+        "en": "Battle rewards depend on how active you were and how you finished. Head over to the\nColiseum and tap Reward to find out more about the prizes."
+      },
+      {
+        "type": "raw",
+        "val": "\n</p>\n\n<div class=\"center_image_container\">\n\t<img src=\"../pvp_award.png\"/>\n</div>\n\n<p>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0292",
+        "en": "Try to win before time runs out. If the battle ends and both opponents have energy left,\nthey both lose."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>"
+      },
+      {
+        "type": "slot",
+        "id": "H0293",
+        "en": "Don't feel bad if you don't win. You'll still get a consolation prize for the damage\nyou do!"
+      },
+      {
+        "type": "raw",
+        "val": "\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n</p>\n\n<a name=\"ref22\"></a>\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0268",
+        "en": "Why do I need glory points?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0294",
+        "en": "Players are rated by their glory points. At the end of tournament weeks you get additional\nunique awards depending on your rating."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>"
+      },
+      {
+        "type": "slot",
+        "id": "H0295",
+        "en": "Head over to the Coliseum and tap Rating to learn more about your rating and prizes\navailable."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>"
+      },
+      {
+        "type": "slot",
+        "id": "H0296",
+        "en": "Note: during non-tournament weeks you can check out the list of winners and best\nplayers from the week before. During those weeks you cannot earn glory points, but you can\nbattle for unique prizes and unlock achievements."
+      },
+      {
+        "type": "raw",
+        "val": "\n\n</p>\n\n<div class=\"center_image_container\">\n\t<img src=\"../pvp_rating.png\"/>\n</div>\n\n<br/>"
+      },
+      {
+        "type": "slot",
+        "id": "H0297",
+        "en": "<a href=\"#top\">Back to Top</a>\n\n<a name=\"ref23\"></a>"
+      },
+      {
+        "type": "raw",
+        "val": "\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0269",
+        "en": "What is a medal?"
+      },
+      {
+        "type": "raw",
+        "val": "</b></br>\n\n<div class=\"center_image_container\">\n\t<img src=\"../medal.png\"/>\n</div>\n\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0298",
+        "en": "A medal is a unique award you get for participating in battles. You can spend medals you've\nsaved up in a special section of the store to buy something really valuable."
+      },
+      {
+        "type": "raw",
+        "val": "\n</p>\n\n<br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</p>\n<a name=\"ref24\"></a>\n\n<p>\n<b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0188",
+        "en": "What are ranks?"
+      },
+      {
+        "type": "raw",
+        "val": "\n</b></br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0299",
+        "en": "Ranks are titles given to the best participants in Merry Battles. There are 13 ranks: from Cabin\nBoy to Pirate King."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0300",
+        "en": "At first you can receive a new rank just by winning Merry Battles."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0301",
+        "en": "Only a limited number of people can have the seven highest ranks. To get them, you have to get\nmore wins than your opponents."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0302",
+        "en": "Those who hold ranks from Navigator to Pirate King receive rewards every day. New rewards won't\ncome until you collect your old one."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br></br>\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0303",
+        "en": "The list of ranks, the number of wins required, and the maximum number of players who can have\nthis rank at one time:"
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_1.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0304",
+        "en": "Cabin Boy is the novice title, for players who have\nless than 10 wins."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_2.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0305",
+        "en": "Pirate is the title for players who have 10 wins."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_3.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0306",
+        "en": "Ship's Doctor is the title for players who have 100\nwins."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_4.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0307",
+        "en": "Rapparee is the title for players who have 250 wins."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_5.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0308",
+        "en": "Cannoneer is the title for players who have 500 wins."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_6.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0309",
+        "en": "Boatswain is the title for players who have 750 wins."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_7.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0310",
+        "en": "Navigator is the title for players who have 1000 wins\n(only 150 players can have this title at one time)."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_8.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0311",
+        "en": "First Mate is the title for players who have 1500 wins\n(only 50 players can have this title at one time)."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_9.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0312",
+        "en": "Quartermaster is the title for players who have 2000\nwins (only 25 players can have this title at one time)."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_10.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0313",
+        "en": "Captain is the title for players who have 2500 wins\n(only 15 players can have this title at one time)."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_11.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0314",
+        "en": "Pirate Baron is the title for players who have 3000\nwins (only 7 players can have this title at one time)."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_12.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0315",
+        "en": "Governor is the title for players who have 4000 wins\n(only 2 players can have this title at one time)."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n<img src=\"../pvp_rank_13.png\"/> "
+      },
+      {
+        "type": "slot",
+        "id": "H0316",
+        "en": "Pirate King is the title for a player with 5000 wins\n(only 1 player can have this title at a time)."
+      },
+      {
+        "type": "raw",
+        "val": "\n</br>\n\n</p><br/><a href=\"#top\">"
+      },
+      {
+        "type": "slot",
+        "id": "H0041",
+        "en": "Back to Top"
+      },
+      {
+        "type": "raw",
+        "val": "</a>\n</body>\n</html>"
+      }
+    ]
+  },
+  "thanksgiving_faq.html": {
+    "bom": false,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\n    <head>\n        <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\n        <style>\n            body { background-color:#FDF2C3; color:#753600; font-family:Arial; font-size: 12pt; }\n            a { color:#c24300; }\n            .center_image_container {\n                text-align: center;\n            }\n        </style>\n    </head>\n    <body>\n        \n        <p>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0317",
+        "en": "Do you want to create gorgeous meals? Our cooks have invented a special system that will help you prepare the yummiest food with minimal effort!"
+      },
+      {
+        "type": "raw",
+        "val": "\n        <br/>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0318",
+        "en": "Study these directions and start cooking."
+      },
+      {
+        "type": "raw",
+        "val": "\n        </p>\n        \n        <p>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0319",
+        "en": "You can get the ingredients from tourists visiting your Island. Each of them gives you a certain number of points. Here is the list of ingredients:"
+      },
+      {
+        "type": "raw",
+        "val": "\n        </p>\n        <img src=\"../tg15_badge_berry.png\"/> <span style=\"vertical-align: 24px\"> - 1</span>\n        <img src=\"../tg15_badge_apple.png\"/> <span style=\"vertical-align: 24px\"> - 2 </span>\n        <img src=\"../tg15_badge_milk.png\"/> <span style=\"vertical-align: 24px\"> - 3 </span>  <br/>\n        <img src=\"../tg15_badge_butter.png\"/> <span style=\"vertical-align: 24px\"> - 4</span>\n        <img src=\"../tg15_badge_eggs.png\"/> <span style=\"vertical-align: 24px\"> - 5</span>\n        <img src=\"../tg15_badge_flour.png\"/> <span style=\"vertical-align: 24px\"> - 6</span><br/>\n        <img src=\"../tg15_badge_potato.png\"/> <span style=\"vertical-align: 24px\"> - 7</span>\n        <img src=\"../tg15_badge_corn.png\"/> <span style=\"vertical-align: 24px\"> - 8</span>\n        <img src=\"../tg15_badge_chicken.png\"/> <span style=\"vertical-align: 24px\"> - 9</span><br/>\n        \n        <p>\n        \n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0320",
+        "en": "Tap the icons above your tourists’ heads and get the ingredients. The number of points determines the dish you’ll get in the end:"
+      },
+      {
+        "type": "raw",
+        "val": "\n        </p>\n        \n        <img src=\"../tg15_jelly.png\"/> <span style=\"vertical-align: 50px\"> - 16</span>\n        <img src=\"../tg15_whisk_sauce.png\"/> <span style=\"vertical-align: 50px\"> - 17 </span>  <br/>\n        <img src=\"../tg15_mashed_potatoes.png\"/> <span style=\"vertical-align: 50px\"> - 18 </span>\n        <img src=\"../tg15_whisk_cake.png\"/> <span style=\"vertical-align: 50px\"> - 19</span> <br/>\n        <img src=\"../tg15_whisk_soup.png\"/> <span style=\"vertical-align: 50px\"> - 20</span>\n        <img src=\"../tg15_whisk_turkey.png\"/> <span style=\"vertical-align: 50px\"> - 21</span><br/>\n        \n        <p>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0321",
+        "en": "You can see the number of points below the button. If you have enough points to cook, you’ll see a picture of your dish. Tap the button and get your reward!"
+      },
+      {
+        "type": "raw",
+        "val": "\n        </p>\n        <div class=\"center_image_container\">\n            <img src=\"../tg15_button.png\"/>\n        </div>\n        <p>\n        <b>"
+      },
+      {
+        "type": "slot",
+        "id": "H0322",
+        "en": "Be careful! If you get more than 21 points, the dish will be ruined!"
+      },
+      {
+        "type": "raw",
+        "val": " </b>\n        <br/>\n        "
+      },
+      {
+        "type": "slot",
+        "id": "H0323",
+        "en": "But don't get upset: Even if you fail, you will still get the same number of secret recipes!"
+      },
+      {
+        "type": "raw",
+        "val": "\n        </p>\n    </body>\n</html>"
+      }
+    ]
+  },
+  "whatsnew.htm": {
+    "bom": false,
+    "parts": [
+      {
+        "type": "raw",
+        "val": "<html>\r\n<head>\r\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"/>\r\n<style>\r\nbody { background-color:transparent; color:#fed16a; font-family:Arial; font-size: 11pt; text-align:left; }\r\na { color:#f5ca66; }\r\n</style>\r\n</head>\r\n<body>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0324",
+        "en": "WHAT'S NEW IN THE VERSION 1.1:"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n--------------------------------------------------<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0325",
+        "en": "- Money collection with one tap"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0326",
+        "en": "- Moving the facilities for free"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0327",
+        "en": "- Roads building for free"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0328",
+        "en": "- Building of facilities on water regions"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0329",
+        "en": "- Game play was diversified"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0330",
+        "en": "- More than 10 new facilities added"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0331",
+        "en": "- More than 120 rewards added, win the rewards and receive bonuses for this"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0332",
+        "en": "- New ingame ratings added"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0333",
+        "en": "- The buildings, bringing income in piastres, appeared"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0334",
+        "en": "- Several ways to earn piastres added"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0335",
+        "en": "- The game was fully rebalanced"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0336",
+        "en": "- The translations in German, French, Italian, Spanish and Chinese are added"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n"
+      },
+      {
+        "type": "slot",
+        "id": "H0337",
+        "en": "- And many-many other things"
+      },
+      {
+        "type": "raw",
+        "val": "<br>\r\n</body></html>"
+      }
+    ]
+  }
+}

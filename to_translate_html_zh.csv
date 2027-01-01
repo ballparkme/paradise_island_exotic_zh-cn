@@ -1,0 +1,338 @@
+﻿id,files,count,tags,en,zh
+H0001,basket_minigame_faq.html,1,"<a name=""top""> <a href=""#ref11""> </a>","<a name=""top"">\n\t\t\t<a href=""#ref11"">How to Play</a>","<a name=""top"">\n\t\t\t<a href=""#ref11"">如何游玩</a>"
+H0002,basket_minigame_faq.html,2,,Bonuses,奖励
+H0003,basket_minigame_faq.html,2,,Sweet Helpers,甜蜜助手
+H0004,basket_minigame_faq.html,2,,Moves,步数
+H0005,basket_minigame_faq.html,2,,How to add moves,如何增加步数
+H0006,basket_minigame_faq.html,2,,How to get balloons,如何获得气球
+H0007,basket_minigame_faq.html,2,,Where to get birthday cards,在哪里获得生日贺卡
+H0008,basket_minigame_faq.html,2,,Tips,技巧
+H0009,basket_minigame_faq.html,1,,How to Play,如何游玩
+H0010,basket_minigame_faq.html,1,,"Make a chain of 3 or more candies of the same type. To do this, just drag your finger over the candies you want to combine, like this:",将 3 个或更多同类型的糖果连成一条链。只需用手指拖过你想组合的糖果即可，就像这样：
+H0011,basket_minigame_faq.html,1,,"The more candies you combine, the more points you earn!",组合的糖果越多，获得的分数就越高！
+H0012,"basket_minigame_faq.html, clans.html",15,,Up,向上
+H0013,basket_minigame_faq.html,1,,Bonuses can be very helpful. They appear when you make a long chain of candies:,奖励道具非常有用。当你把糖果连成长链时，它们就会出现：
+H0014,basket_minigame_faq.html,1,,Doubles your points.,使你的分数翻倍。
+H0015,basket_minigame_faq.html,1,,Gives you an extra move.,额外增加一步。
+H0016,basket_minigame_faq.html,1,,Removes all candies of this type.,清除所有这种类型的糖果。
+H0017,basket_minigame_faq.html,1,,Found yourself in a sticky situation? There's always a way out - just activate a helper.,遇到棘手的情况了吗？总有办法摆脱困境——只要启用一个助手就行。
+H0018,basket_minigame_faq.html,1,,The Rooster removes one candy of your choice. Select it and then tap the tile you want to clear.,公鸡会移除一颗你选择的糖果。选中它，然后点击你要清除的格子。
+H0019,basket_minigame_faq.html,1,,Are the odds against you? The Supersweet Lollipop will add lots of bonuses to the game! Just tap on it and then on any other candy.,运气不站在你这边？超甜棒棒糖会为游戏添加大量奖励道具！只需点击它，再点击任意一颗糖果。
+H0020,basket_minigame_faq.html,1,,Feel like you're running out of combos? The Exploding Cupcake will help you take the heat off! Tap on the cupcake and then on any candy.,感觉连击快用完了？爆炸纸杯蛋糕能帮你解围！点击纸杯蛋糕，再点击任意一颗糖果。
+H0021,basket_minigame_faq.html,1,,"If there are barely any combos left, you can shuffle all the tiles. Alas, this doesn't preserve bonuses. This trick can only be used once.",如果剩下的可组合机会屈指可数，你可以洗牌重排所有格子。不过这样不会保留奖励道具。这个技巧每局只能使用一次。
+H0022,basket_minigame_faq.html,1,,You can continue playing until you run out of moves. Always keep track of how many moves are left.,只要还有步数，你就可以继续玩下去。请随时留意剩余步数。
+H0023,basket_minigame_faq.html,1,,"If you fail to achieve a goal, you can add some more moves. You can do this in a special window that appears at the end of the game.",如果没有达成目标，你可以增加一些步数。可以在游戏结束时出现的特殊窗口中操作。
+H0024,basket_minigame_faq.html,1,,"You get two balloons for every thousand points earned. When you reach 9,000 points, you will get two more bonus balloons for every extra thousand. After you earn 20,000 points, you'll no longer get balloons.","每获得一千分，你就能得到两个气球。达到 9,000 分后，每多一千分你还能额外获得两个奖励气球。获得 20,000 分后，就不再发放气球了。"
+H0025,basket_minigame_faq.html,1,,"Every time a gift appears over the basket, you get six birthday cards at once. You can also find cards in the gifts from time to time, or get them from the tourists who sometimes put them under the cake.",每当篮子上方出现礼物时，你可以一次性获得六张生日贺卡。有时也能在礼物中找到贺卡，或者从偶尔把贺卡放在蛋糕下面的游客那里得到。
+H0026,basket_minigame_faq.html,1,,Bigger is better! A big chain will give you more points than two small ones. Sweet Helpers will also come in handy - they can be found in the Store at any time. You can visit the Store directly from the mini-game: just tap on the bonus you need.,越长越好！一条长链比两条短链能带来更多分数。甜蜜助手也会派上用场——它们随时都能在商店里找到。你可以直接从迷你游戏进入商店：只需点击你需要的奖励道具。
+H0027,basket_minigame_faq.html,1,,Two games with a low score will bring you less balloons than one game with a high score. Sometimes extra moves can significantly affect your score.,两局低分游戏得到的气球比一局高分游戏更少。有时候，额外的步数会显著影响你的分数。
+H0028,basket_minigame_faq.html,1,,"Ran out of birtday cards a step away from filling the basket? No big deal, you can always find them in the Store.",距离填满篮子只差一步，生日贺卡却用完了？没关系，你在商店里随时都能找到它们。
+H0029,basket_minigame_faq.html,1,,"Don't like how the candies are arranged? Tap the shuffle button - it's free. But remember, it doesn't save bonuses.",不喜欢糖果的排列方式？点击洗牌按钮——这是免费的。但请记住，它不会保留奖励道具。
+H0030,boss_faq.html,1,"<a name=""top""> <a href=""#ref11""> </a>","<a name=""top"">\n\t\t\t\n\t\t\t<a href=""#ref11"">How to start battle with the boss?</a>","<a name=""top"">\n\t\t\t\n\t\t\t<a href=""#ref11"">如何开始与首领战斗？</a>"
+H0031,boss_faq.html,2,,How to invite friends and allies?,如何邀请好友和盟友？
+H0032,"boss_faq.html, pvp_faq.html",4,,How to fight?,如何战斗？
+H0033,boss_faq.html,2,,How the reward is defined?,奖励是如何确定的？
+H0034,boss_faq.html,2,,What if I lose?,如果我失败了怎么办？
+H0035,boss_faq.html,2,,How many times can I start a battle?,我可以发起多少次战斗？
+H0036,boss_faq.html,1,,"Dear friends, now you have a great chance to get even deeper to the world of Paradise Island and get acquainted with the one of the most powerful inhabitants of these places - bosses!",亲爱的朋友们，现在你有机会更深入地探索天堂岛的世界，并结识这些地方最强大的居民之一——首领！
+H0037,boss_faq.html,1,,"Try your strength, fight with furious pirates, giants and other bosses alone or together with friends and get fabulous rare treasures, money and experience as a reward!",试试你的实力吧，独自或与好友一起对抗狂暴的海盗、巨人和其他首领，赢取丰厚的稀有宝藏、金钱和经验作为奖励！
+H0038,boss_faq.html,1,,How to start battle with the boss?,如何开始与首领战斗？
+H0039,boss_faq.html,1,,"You can start your own fight, accept invitations from friends or find an opened battle of one of the players and join it. To get to the battle you need to collect the required resources, for example, Black Spots or Icicles.",你可以自己发起战斗、接受好友的邀请，或者找到其他玩家已开启的战斗并加入。要进入战斗，你需要收集所需的资源，例如黑斑或冰锥。
+H0040,boss_faq.html,1,,You can get them from tourists or buy them in the window when starting a battle.,这些资源可以从游客那里获得，也可以在开始战斗的窗口中购买。
+H0041,"boss_faq.html, expedition_faq.html, halloween_faq.html, minigame_permanent_faq.html, pvp_faq.html, pvp_permanent_faq.html",41,,Back to Top,返回顶部
+H0042,boss_faq.html,1,,"Use the button “Invite” to invite friends to your battle. If you want other players to join your battle, remove the tick by “Invitation only”.",使用“邀请”按钮邀请好友加入你的战斗。如果你想让其他玩家加入你的战斗，请取消“仅限邀请”的勾选。
+H0043,boss_faq.html,1,,You need weapon to fight.,战斗需要武器。
+H0044,boss_faq.html,1,,You can get it by exchanging with special tourists or buy it in the battle window. Pay your attention that some weapon requires time for reload. More expensive weapon deal more damage and needs less time to be reloaded.,你可以与特殊游客交换获得武器，或者在战斗窗口中购买。请注意，有些武器需要时间重新装填。越贵的武器造成的伤害越高，装填时间也越短。
+H0045,boss_faq.html,1,,"You will get a unique chest, money and experience as a reward. If you take one of the prize places, defeated boss will present you new prizes with treasures for some time more.",作为奖励，你将获得一个独特的宝箱、金钱和经验。如果你获得了名次，被击败的首领还会在一段时间内继续赠送装满宝藏的新奖品。
+H0046,boss_faq.html,1,,The place you take depends on your activity in the battle.,你的名次取决于你在战斗中的活跃程度。
+H0047,boss_faq.html,1,,Don’t  be sad if you did not defeated the Boss in time. You will get a recognition prize for the dealt damage.,如果你没能及时击败首领，也别难过。你仍会因造成的伤害而获得参与奖。
+H0048,boss_faq.html,1,,The number of battles is limited only by the time of the event. You can start new battle if you have finished the previous one and collected the reward for it.,战斗次数只受活动时间限制。只要完成了上一场战斗并领取了奖励，你就可以发起新的战斗。
+H0049,clans.html,1,"<a name=""top""> <a href=""#ref11""> </a>","<a name=""top"">\n\n    <a href=""#ref11"">What is an island union?</a>","<a name=""top"">\n\n    <a href=""#ref11"">什么是岛屿联盟？</a>"
+H0050,clans.html,2,,How do I join an union?,如何加入联盟？
+H0051,clans.html,2,,How do I make my own union?,如何创建自己的联盟？
+H0052,clans.html,2,,How do I disband an union?,如何解散联盟？
+H0053,clans.html,2,,Rating points,评级积分
+H0054,clans.html,2,,How do I get rating points?,如何获得评级积分？
+H0055,clans.html,2,,How are rating points calculated?,评级积分如何计算？
+H0056,clans.html,1,,Island unions,岛屿联盟
+H0057,clans.html,1,,What is an island union?,什么是岛屿联盟？
+H0058,clans.html,1,,"An union is a union of islands that opens the door to new development for your Island. You can participate in union events, sign profitable contracts, and find like-minded accomplices. A separate chat is set up for the union to coordinate its efforts or simply have some friendly conversation.",联盟是由多个岛屿组成的联合体，能为你岛屿的发展打开新局面。你可以参加联盟活动、签订有利可图的合同，并找到志同道合的伙伴。联盟设有独立的聊天频道，方便协调行动或随意闲聊。
+H0059,clans.html,1,,"You will need to build the Embassy to join an existing union. After you build it, you will be presented with a choice: create your own island union or join an existing one. If you choose ""Find union,"" you will be able to look through the island unions that are the best fits for you. Remember that you can only request to join one union, though you can withdraw your request whenever you want. Requests have two days to be reviewed until they are automatically withdrawn.",你需要建造大使馆才能加入现有的联盟。建成后，你将面临选择：创建自己的岛屿联盟，或加入现有联盟。如果你选择“寻找联盟”，就可以浏览最适合你的岛屿联盟。请记住，你只能申请加入一个联盟，但随时可以撤回申请。申请会在两天内被审核，逾期将自动撤回。
+H0060,clans.html,1,,"You will need to build the Embassy to join an existing union. After you build it, you will be presented with a choice: create your own island union or join an existing one. If you choose to create your own, you will be asked to choose a name and emblem for your new union in addition to writing a brief description for other players to see. Be careful: union names can only contain letters, and you will not be able to change the name after the union is created.",你需要建造大使馆才能加入现有的联盟。建成后，你将面临选择：创建自己的岛屿联盟，或加入现有联盟。如果你选择创建自己的联盟，除了为新联盟撰写一段简短介绍供其他玩家查看外，还需要为它取一个名字并挑选一个徽章。请注意：联盟名称只能包含字母，且联盟创建后名称将无法更改。
+H0061,clans.html,1,,"To disband your island union, first remove the other members. Then you will be able to leave the union yourself, at which point it will no longer exist. Remember that the union's progress will be irretrievably lost! Only union heads can disband unions.",要解散你的岛屿联盟，请先移除其他成员。之后你就可以自行退出联盟，届时联盟将不复存在。请记住，联盟的进度将无法恢复！只有盟主才能解散联盟。
+H0062,clans.html,1,,Why do I need rating points?,我为什么需要评级积分？
+H0063,clans.html,1,,Rating points identify the most successful island unions and players.,评级积分用于评选最成功的岛屿联盟和玩家。
+H0064,clans.html,1,,"You can get rating points by visiting your Island every day, as well as by participating in the Merry Battles at the Coliseum. The more successful your union members are in battles, the higher the union's rating.",每天访问你的岛屿，以及参加斗兽场的欢乐战斗，都可以获得评级积分。你的联盟成员在战斗中表现越出色，联盟的评级就越高。
+H0065,clans.html,1,,Players finishing first or second in Merry Battles win rating points for themselves and their unions after their victories.,在欢乐战斗中取得第一名或第二名的玩家，获胜后能为自己和所属联盟赢得评级积分。
+H0066,error.html,1,,Server connection failed. Please check your internet connection.,服务器连接失败。请检查你的网络连接。
+H0067,expedition_faq.html,1,"<a name=""top""> <a href=""#ref11""> </a>","<a name=""top"">\n\t\t\t\n\t\t\t<a href=""#ref11"">What's a ""journey""?</a>","<a name=""top"">\n\t\t\t\n\t\t\t<a href=""#ref11"">什么是“旅程”？</a>"
+H0068,expedition_faq.html,2,,How do you start a journey?,如何开始一段旅程？
+H0069,expedition_faq.html,2,,What's the difference between the locations?,各个地点有什么区别？
+H0070,expedition_faq.html,2,,What's the difference between the travelers?,各位旅行者有什么区别？
+H0071,expedition_faq.html,2,,How do you plot a route?,如何规划路线？
+H0072,expedition_faq.html,2,,"What does ""repeat expedition"" mean?",“重复探险”是什么意思？
+H0073,expedition_faq.html,1,,"What's a ""journey""?",什么是“旅程”？
+H0074,expedition_faq.html,1,,A journey is an adventure into unexplored places on your Island. It's a way to win interesting prizes and find hidden caches of untold treasure!,旅程是前往岛上未探索之地的冒险。这是赢得有趣奖品、发现隐藏的无尽宝藏的途径！
+H0075,expedition_faq.html,1,,"You need to open the expedition center to start a journey. To open the expedition center, set up equipment and allot money for the materials you need. The expedition center is on the beach to the right of the pier.",你需要开启探险中心才能开始旅程。要开启探险中心，请设置好设备，并投入所需的材料费。探险中心在海滩上，位于码头的右侧。
+H0076,expedition_faq.html,1,,"To head off on an exciting journey, choose a location. Select a good team and plot your route. There's treasure close by - you just need to get to it!",要踏上一段激动人心的旅程，请选择一个地点。挑选一支优秀的队伍并规划路线。宝藏就在近旁——你只需前往获取！
+H0077,expedition_faq.html,1,,"The expedition center has several locations to explore: the forest, the valley, the mountains, and the cave. These locations differ in terms of the difficulty and duration of the journeys. The more difficult the location, the more likely you are to find a valuable cache.",探险中心有几个可供探索的地点：森林、山谷、山地和洞穴。这些地点的难度和旅程时长各不相同。地点难度越高，找到珍贵宝藏的可能性就越大。
+H0078,expedition_faq.html,1,,"Travelers differ in their skills and their ability to find rarer types of treasure. The more it costs to hire a traveler, the more useful they are. If you want to find the best prize chests, choose a capable team and embark on the more difficult expeditions.",旅行者们的技能以及发现稀有宝藏的能力各不相同。雇佣旅行者的花费越高，他们就越有用。如果你想找到最好的奖励宝箱，就挑选一支能干的队伍，踏上更艰难的探险吧。
+H0079,expedition_faq.html,1,,"After you select your team, you need to plot your route. You need to find a route from the entrance on the left to the exit on the right. How quickly you manage that determines the final time of your journey. You can also choose to set the ideal route for 1 piastre. In that case, your journey time will be the shortest possible.",选好队伍后，你需要规划路线。你需要找到一条从左边的入口通往右边出口的路线。你规划得越快，旅程的最终用时就越短。你也可以花费 1 皮阿斯特设置理想路线。那样的话，你的旅程用时将是最短的。
+H0080,expedition_faq.html,1,,"You can choose to put an existing expedition on repeat. To repeat an expedition with the existing team members and route, use certificates. Certificates can be purchased in the store or in the repeats menu. Certificates contain different numbers of activated repeats.",你可以将已完成的探险设置为重复进行。要使用原班人马和原路线重复探险，请使用证书。证书可以在商店或“重复”菜单中购买。不同证书包含的可重复次数不同。
+H0081,halloween_faq.html,1,,Do you want a truly fantastic Halloween on your Island? Then you'll have to invite some very special guests. Here's some help on how to get that done.,你想在岛上度过一个真正梦幻的万圣节吗？那你就得邀请一些非常特别的客人。这里有一些关于如何做到这一点的帮助。
+H0082,halloween_faq.html,2,,How do I summon monsters?,如何召唤怪物？
+H0083,halloween_faq.html,2,,What do you need from those monsters?,你需要那些怪物做什么？
+H0084,halloween_faq.html,2,,How often do monsters appear?,怪物多久出现一次？
+H0085,halloween_faq.html,2,,What’s necessary to make sure that monsters come to my Island?,要确保怪物来到我的岛上，需要做些什么？
+H0086,halloween_faq.html,1,,"Don’t offer luxurious hotel rooms to monsters; they will not be impressed. Monsters need special quarters to make them happy, such as a Grave, a Gloomy Tree or a Vampire’s Crypt. All these decorations can be found in our shop.",别把豪华客房提供给怪物，它们不会为此动心。怪物需要特殊的住所才能开心，比如坟墓、阴森树或吸血鬼地窖。所有这些装饰都可以在我们的商店里找到。
+H0087,halloween_faq.html,1,,"Each decoration will increase the chance of a monster’s visit by 20%, yet no more than 100%.",每件装饰都会使怪物到访的几率提高 20%，但最高不超过 100%。
+H0088,halloween_faq.html,1,,Do you want to summon a certain kind of monster? Here's a tip:,想召唤某种特定的怪物？这里有个小提示：
+H0089,halloween_faq.html,1,,"Strange as it might seem, Vampires, Ghosts and Zombies are a great source of materials! Of course, you could get the materials you need for building by completing quests, but monsters will speed up the process of gathering resources.",看似奇怪，但吸血鬼、幽灵和僵尸是绝佳的材料来源！当然，你也可以通过完成任务获得建造所需的材料，但怪物能加快收集资源的速度。
+H0090,halloween_faq.html,1,,"Watch this timer: when the time runs out, monsters could appear. Note that the more monster lairs you have, the higher the probability is that monsters will visit your Island!",留意这个计时器：时间一到，怪物就可能出现。注意，你拥有的怪物巢穴越多，怪物到访你岛屿的概率就越高！
+H0091,halloween_faq.html,1,,"You will need no less than five monster lairs of a certain type. For example, if you have five Gloomy Trees, a Ghost will come to your Island every half an hour. Don’t forget to remove the Trees if you have no need of the Ghosts any longer.",你需要不少于五个同类型的怪物巢穴。例如，如果你有五棵阴森树，每隔半小时就会有一只幽灵来到你的岛上。如果你不再需要幽灵，别忘了把树移除。
+H0092,halloween_faq.html,1,,No more than 10 monsters can visit your Island at the same time!,同一时间最多只能有 10 只怪物到访你的岛屿！
+H0093,help.html,1,"<b> </b> <span id=""support_id_container""> </span> <a href=""#copy_support_id_to_buffer""> </a>","<b>Support ID: </b><span id=""support_id_container""></span> <a href=""#copy_support_id_to_buffer"">(copy)</a>","<b>支持 ID： </b><span id=""support_id_container""></span> <a href=""#copy_support_id_to_buffer"">（复制）</a>"
+H0094,help.html,1,,Privacy Policy,隐私政策
+H0095,help.html,2,,What is the game about?,这款游戏讲的是什么？
+H0096,help.html,2,,How do I make money?,如何赚钱？
+H0097,help.html,2,,What is the Administrative Building for?,行政大楼有什么用途？
+H0098,help.html,2,,Why should I hire staff?,为什么我需要雇佣员工？
+H0099,help.html,2,,What is electricity for?,电力有什么用？
+H0100,help.html,2,,How do I level up?,如何升级？
+H0101,help.html,2,,How do I earn gold piastres?,如何获得黄金皮阿斯特？
+H0102,help.html,2,,How do I start a new game?,如何开始新游戏？
+H0103,help.html,2,,There is a pier on the island. What is it for?,岛上有一个码头，它有什么用？
+H0104,help.html,2,,What do the red buoys in the ocean mean?,海洋里的红色浮标是什么意思？
+H0105,help.html,2,,How can I increase the swim area?,如何扩大游泳区域？
+H0106,help.html,2,,How can I get more territory to build on?,如何获得更多的建造领地？
+H0107,help.html,1,,Where can tourists go?,游客都能去哪里？
+H0108,help.html,1,,How do I build things?,如何建造东西？
+H0109,help.html,2,,"When I try to build something, I get a message that I don't have enough staff. How do I hire staff?",我想建造东西时，系统提示员工不足。我该如何雇佣员工？
+H0110,help.html,2,,What's the right way to build a road? Why can't I build one?,建造道路的正确方式是什么？为什么我建不了？
+H0111,help.html,2,,Can I put buildings anywhere?,我可以把建筑放在任何地方吗？
+H0112,help.html,2,,How do I get rid of obstacles and clutter?,如何清除障碍物和杂物？
+H0113,help.html,2,,A monkey wrench and hammer icon has appeared over a building. What does that mean?,建筑上方出现了一个扳手和锤子的图标，这代表什么？
+H0114,help.html,2,,Why should I upgrade buildings?,为什么要升级建筑？
+H0115,help.html,2,,Why would I need to demolish anything?,我为什么需要拆除东西？
+H0116,help.html,2,,What types of buildings can I build?,我可以建造哪些类型的建筑？
+H0117,help.html,2,,How do I move buildings?,如何移动建筑？
+H0118,help.html,2,,What are journeys?,什么是旅程？
+H0119,help.html,1,,All right! How do I go on a journey?,好的！我要怎么开始一段旅程？
+H0120,help.html,2,,What is the difference between locations?,各个地点有什么区别？
+H0121,help.html,2,,What is the difference between travelers?,各位旅行者有什么区别？
+H0122,help.html,2,,How do I map out an expedition route?,如何规划探险路线？
+H0123,help.html,2,,"What does ""repeat the expedition"" mean?",“重复探险”是什么意思？
+H0124,help.html,1,,Game Basics,游戏基础
+H0125,help.html,1,,"You are the chief manager of your island. Build hotels and stores, restaurants and entertainment venues, collect profit from them, and expand your resort.",你是岛屿的首席管理者。建造酒店和商店、餐厅和娱乐场所，收取它们的收益，并扩建你的度假村。
+H0126,help.html,27,,To top,返回顶部
+H0127,help.html,1,,"Tourists bring in the lion's share of your profit. They come to your island on vacation and spend money on goods and services. All buildings (except non-commercial ones) produce profit thanks to tourism, although buildings' rates of production and profit caps may vary. If you see a dollar sign",游客为你带来绝大部分收益。他们来岛上度假，在商品和服务上花钱。所有建筑（非商业建筑除外）都靠旅游业产生收益，不过各建筑的产出速度和收益上限可能不同。如果你看到某个建筑上方出现一个美元符号
+H0128,help.html,1,,"over a building, it means you need to collect its profit for the building to resume business.",这意味着你需要收取它的收益，建筑才能继续营业。
+H0129,help.html,1,,"The Administrative Building houses your headquarters, so in one sense, it's the most important building you have. From it you oversee and manage everything that happens on your island. Upgrades to the Administrative Building allow you to hire more staff.",行政大楼是你的总部所在地，所以从某种意义上说，它是你最重要的建筑。你从这里统筹管理岛上发生的一切。升级行政大楼可以让你雇佣更多员工。
+H0130,help.html,1,,"Your employees are your human resources. They work in buildings, maintain facilities, and provide services to tourists to make sure that their stay on your island is memorable and pleasant. Every building requires a certain amount of staff to operate, and the more buildings you plan to have, the more staff you need.",员工就是你的宝贵人力资源。他们在建筑里工作、维护设施、为游客提供服务，确保游客在岛上的逗留难忘而愉快。每座建筑都需要一定数量的员工才能运转，你计划拥有的建筑越多，需要的员工就越多。
+H0131,help.html,1,,"Electricity provides the energy to power buildings. Each building consumes a certain amount of energy. In order to increase power output, you can build Windmills, Energy Generators, and Solar Power Plants",电力为建筑提供能源。每座建筑都会消耗一定的电力。要增加发电量，你可以建造风车、能源发生器和太阳能发电站
+H0132,help.html,1,,"(tap Build in the left lower corner, and then navigate to the third tab, Facilities, to find them).",（点击左下角的“建造”，然后切换到第三个标签页“设施”即可找到它们）。
+H0133,help.html,1,,"Build, repair, and upgrade buildings; buy decorations; and collect profit. Eventually you will level up.",建造、修复和升级建筑；购买装饰；收取收益。最终你会升级。
+H0134,help.html,1,,You can buy gold piastres,你可以购买黄金皮阿斯特，
+H0135,help.html,1,,in the Store. Tap Add in the upper part of the screen and enter the amount you want.,在商店里。点击屏幕上方的“添加”，输入你想要的金额。
+H0136,help.html,1,,Tap the star button and choose New Game. Please note that all your current progress will be lost!,点击星星按钮并选择“新游戏”。请注意，你目前的所有进度都会丢失！
+H0137,help.html,1,,The Island and Its Visitors,岛屿与其访客
+H0138,help.html,1,,Ships regularly come to your island and dock at the pier. These ships bring new tourists and take away those whose vacation has come to an end.,船只定期来到你的岛屿并停靠在码头。这些船只带来新的游客，并接走假期已结束的游客。
+H0139,help.html,1,,The buoys mark the area where the tourists can swim. No one is allowed to swim past the buoys.,浮标标出了游客可以游泳的区域。任何人都不允许游过浮标。
+H0140,help.html,1,,Tap Build and open the fifth tab. You can then choose from several options (shown as squares with water and a buoy) to improve the swim area.,点击“建造”并打开第五个标签页。然后你可以从几个选项（显示为带水和浮标的方格）中选择来扩大游泳区域。
+H0141,help.html,1,,Tap Build and navigate to the fifth tab. You can then choose from several options (shown as squares with grass and a section of fence) to increase your available territory and develop your resort further. The arrow in the square indicates the direction of the expansion.,点击“建造”并切换到第五个标签页。然后你可以从几个选项（显示为带草地和一段栅栏的方格）中选择来扩大你的可用领地，进一步开发你的度假村。方格中的箭头表示扩建的方向。
+H0142,help.html,1,,Where can tourists go on the island?,游客在岛上能去哪里？
+H0143,help.html,1,,Tourists can go along roads or take walks on the beach.,游客可以沿道路行走，也可以在海滩上散步。
+H0144,help.html,1,,Buildings and Decorations,建筑与装饰
+H0145,help.html,1,,How do I build?,如何建造？
+H0146,help.html,1,,Tap the big Build button in the lower left corner. Choose a building you want to build and place it on the map. Each building takes a certain amount of time to build. Note that the building's entrance must always face a road.,点击左下角的大“建造”按钮。选择一个你想建造的建筑并把它放到地图上。每座建筑都需要一定的时间来建造。注意，建筑的入口必须始终朝向道路。
+H0147,help.html,1,,Upgrade the Administrative Building to hire more staff.,升级行政大楼以雇佣更多员工。
+H0148,help.html,1,,"Tap the button with a road section on it in the bottom menu, then choose a starting point.\nTo complete construction, connect the new road to an existing stretch of road on your island.",点击底部菜单中带有一段道路的按钮，然后选择一个起点。\n要完成建造，请把新道路连接到岛上已有的路段。
+H0149,help.html,1,,"Yes, as long as the building is next to a road in an obstacle-free area. When you select where to put a building, suitable locations will be highlighted in green. Note that the building's entrance must always face a road.",可以，只要建筑紧邻道路且周围没有障碍物。当你选择建筑的放置位置时，合适的位置会以绿色高亮显示。注意，建筑的入口必须始终朝向道路。
+H0150,help.html,1,,"Tap the button with a tractor on it (right next to the Road button) and choose which objects you would like to remove. The selected objects will become transparent, and the cost of the work will appear at the bottom of the screen. If everything looks fine, tap the green circle to confirm and begin work. Otherwise, tap the red circle.",点击带拖拉机的按钮（就在道路按钮旁边），选择你想清除的物体。选中的物体会变成透明，施工费用会显示在屏幕底部。如果一切无误，点击绿色圆圈确认并开始施工。否则点击红色圆圈。
+H0151,help.html,1,,It means that the building needs work to continue functioning. It won't bring you any profit until you repair it.,这意味着这座建筑需要修缮才能继续运转。在修好之前，它不会为你带来任何收益。
+H0152,help.html,1,,"To repair the building, tap on it and select Repair.",要修复建筑，点击它并选择“修复”。
+H0153,help.html,1,,Upgraded buildings bring in more profit. You can upgrade a building multiple times.,升级后的建筑能带来更多收益。你可以多次升级同一座建筑。
+H0154,help.html,1,,"Tap on the building you want to upgrade, then tap Upgrade.",点击你想升级的建筑，然后点击“升级”。
+H0155,help.html,1,,"As you develop your island and progress through the game, more advanced and impressive-looking buildings become available to you. You may decide to demolish older buildings to make room for new ones. Note that demolishing a building is not instantaneous; it takes time.",随着你在游戏中不断发展岛屿，更高级、更气派的建筑会向你开放。你可能会决定拆除较旧的建筑，为新建筑腾出空间。请注意，拆除建筑并非瞬间完成，它需要时间。
+H0156,help.html,1,,All buildings are divided into three categories according to their function:,所有建筑按功能分为三类：
+H0157,help.html,1,,"Commercial buildings, such as hotels, shops, museums, and restaurants, are primarily sources of income. Some buildings have a high Luxury rating; these elite buildings generate especially high profits and give your island a unique and impressive appearance.",商业建筑，如酒店、商店、博物馆和餐厅，主要是收益来源。有些建筑拥有很高的“奢华”等级；这些精英建筑能带来特别高的收益，并让你的岛屿拥有独特而气派的外观。
+H0158,help.html,1,,"Service facilities, or non-commercial buildings, provide essentials like electricity and ensure your resort's ongoing operation.",服务设施（即非商业建筑）提供电力等必需品，保障度假村的持续运转。
+H0159,help.html,1,,"Decorations, such as alleys, parks, gardens, trees, flower beds, and other landscaping elements serve an aesthetic purpose. Use them to give your resort a unique appearance and special atmosphere, and make it a truly unforgettable tropical paradise!",装饰，如小巷、公园、花园、树木、花坛和其他景观元素，具有美化作用。用它们赋予你的度假村独特的外观和特别的氛围，使它成为真正令人难忘的热带天堂！
+H0160,help.html,1,,"Before you can move a building, you have to clear its new location of obstacles and make sure the building's entrance will be on a road. Select a building you want to move and tap Move in the menu, then drag it to its new location. Note that you can rotate the building before you set it down.",在移动建筑之前，你必须先清除新位置上的障碍物，并确保建筑的入口将朝向道路。选择你想移动的建筑，点击菜单中的“移动”，然后把它拖到新位置。注意，放下建筑之前你可以旋转它。
+H0161,help.html,1,,"You can go on journeys to unexplored parts of your island. Each journey is an exciting adventure, and adventures mean great fun and amazing rewards of great riches and untold treasures!",你可以前往岛上未探索的区域展开旅程。每段旅程都是一次激动人心的冒险，而冒险意味着无尽的乐趣，以及巨额财富和数不清的珍宝作为丰厚奖励！
+H0162,help.html,2,,Go back,返回
+H0163,help.html,1,,How do I go on a journey?,如何开始一段旅程？
+H0164,help.html,1,,"To go on journeys, you need to open the Expedition Center, which is on the beach to the right of the pier. The center requires equipment and funding, so you need to take care of that first.",要开始旅程，你需要开启探险中心，它位于海滩上、码头的右侧。探险中心需要设备和资金，所以你得先处理好这些。
+H0165,help.html,1,,"A successful journey requires careful preparation. Select your destination, assemble a skilled team, and map out your route. Then the riches and treasure are practically already yours!",一段成功的旅程离不开精心准备。选择目的地，组建一支精锐的队伍，并规划好路线。然后，财富和宝藏几乎就已经属于你了！
+H0166,help.html,1,,"You can choose from several destinations in the Expedition Center: the forest, the valley, the mountains, and the cave. They differ in terms of the difficulty and duration of the journey. The more difficult a location is to explore, the more likely you are to find great treasure there. Each expedition requires at least one explorer with location-specific training and experience.",探险中心有多个目的地可供选择：森林、山谷、山地和洞穴。它们的难度和旅程时长各不相同。地点越难探索，你越有可能在那里找到珍贵的宝藏。每次探险至少需要一名接受过该地点专项训练的探险家。
+H0167,help.html,1,,"Travelers differ in terms of their experience and ability to find treasure. Some travelers have had training that makes them particularly qualified to explore a certain location, and an expedition should employ at least one location-specific traveler. If such a specialist has been hired and is available, they will be added to the team automatically. You can choose the rest of the team manually. It costs more money to hire a seasoned explorer than a regular traveler, but their experience may be crucial to the expedition's success. If you want to find chests with the greater treasures, don't skimp on hiring a competent crew! Employ the best professionals and send them to challenging locations where they can show their full worth.",各位旅行者的经验和寻宝能力各不相同。有些旅行者接受过专门训练，特别适合探索某个地点，因此一支探险队中应至少雇佣一名对应地点的旅行者。如果已雇佣这样的专家且其空闲，他们会自动加入队伍。其余队员你可以手动挑选。雇佣经验丰富的探险家比雇佣普通旅行者花费更多，但他们的经验可能对探险的成功至关重要。如果你想找到装有更丰厚宝藏的宝箱，就别在雇佣得力人员上省钱！雇佣最优秀的专业人员，把他们派往充满挑战的地点，让他们充分展现自己的价值。
+H0168,help.html,1,,"After you have assembled your team, you need to map out an efficient route that will take the expedition from the entrance (on the left) to the exit (on the right). The quicker you do it, the less time the journey will take. You can spend a gold piastre and have the perfect route mapped out for you automatically. This way, the journey takes the shortest possible time.",组建好队伍后，你需要规划一条高效路线，让探险队从左边的入口走到右边的出口。你规划得越快，旅程耗费的时间就越短。你可以花一个黄金皮阿斯特，让系统自动为你规划出完美路线。这样旅程用时将是最短的。
+H0169,help.html,1,,"Once an expedition returns from a journey, you can send the same team along the same route again, saving time and money. In order to do that, you need to purchase special certificates in the store or in the repeats menu. The number of times you can send an expedition on a repeat journey depends on the type of the certificate you buy.",探险队完成旅程归来后，你可以让同一支队伍沿同一路线再次出发，既省时又省钱。为此，你需要在商店或“重复”菜单中购买特殊证书。你能让探险队重复旅程的次数取决于你所购买的证书类型。
+H0170,minigameQuest_faq.html,1,,Will you just look at them! What are they doing there on the shore?,快看看它们！它们在岸上做什么呢？
+H0171,minigameQuest_faq.html,1,,Let's try to get them back to the sea. The easiest way to do that would be to link the creatures\n        of the same kind in a chain. Just drag your finger over them like this:,让我们把它们送回大海吧。最简单的办法就是把同类的生物\n        连成一条链。只需像这样用手指拖过它们：
+H0172,minigameQuest_faq.html,1,,"But remember, they must be adjacent to each other for this to work.",但请记住，它们必须彼此相邻才能连上。
+H0173,minigameQuest_faq.html,1,,"If you manage to build a sufficiently long chain, you get a bonus. You will see it in the bottom\n        right corner of the cell.",如果你能连成足够长的链，就能获得奖励道具。你会在格子的\n        右下角看到它。
+H0174,minigameQuest_faq.html,1,,Include this bonus in the chain and get twice the points!,把这个奖励道具纳入链中，即可获得双倍分数！
+H0175,minigameQuest_faq.html,1,,Activate the bonus and get an extra move.,启用这个奖励道具，可获得额外一步。
+H0176,minigameQuest_faq.html,1,,Here's another type of bonus; it returns all sea creatures of the same kind to the sea.,还有一种奖励道具；它能把所有同类的海洋生物送回大海。
+H0177,minigameQuest_faq.html,1,,"And remember, the longer the chain, the more points you get.",记住，链越长，得分越高。
+H0178,minigameQuest_faq.html,1,,"Go on, and set a record or twenty!",继续加油，创造一两个纪录吧！
+H0179,minigame_permanent_faq.html,1,,Welcome to The Beach mini game!,欢迎来到“海滩”迷你游戏！
+H0180,minigame_permanent_faq.html,1,,"The sea washes a lot of trash ashore, but sometimes you can find real treasure among the garbage. Below you’ll find information on how to properly organize a search.",大海把大量垃圾冲上岸，但有时你也能在垃圾堆里发现真正的宝藏。下面你将了解如何有条不紊地展开搜寻。
+H0181,minigame_permanent_faq.html,2,,How do I play the mini game?,如何玩这个迷你游戏？
+H0182,minigame_permanent_faq.html,2,,What are bonuses for?,奖励道具有什么用？
+H0183,minigame_permanent_faq.html,2,,How do I use assistants?,如何使用助手？
+H0184,minigame_permanent_faq.html,2,,How do I use boosters?,如何使用强化道具？
+H0185,minigame_permanent_faq.html,2,,What does the gamepad icon mean?,游戏手柄图标是什么意思？
+H0186,minigame_permanent_faq.html,2,,What is energy?,什么是能量？
+H0187,minigame_permanent_faq.html,2,,What is the purpose of rating?,评级有什么用？
+H0188,"minigame_permanent_faq.html, pvp_permanent_faq.html",4,,What are ranks?,什么是等级？
+H0189,minigame_permanent_faq.html,2,,How do I acquire more points?,如何获得更多分数？
+H0190,minigame_permanent_faq.html,1,,Take a look at this! What are all these guys doing on the shore?,看看这个！这些家伙在岸上做什么呢？
+H0191,minigame_permanent_faq.html,1,,Let’s try and send them back to the sea! The simplest way to do it would be to group creatures of the same kind together. Just slide your finger across them like this:,我们试着把它们送回大海吧！最简单的办法就是把同类的生物归到一起。只需像这样用手指滑过它们：
+H0192,minigame_permanent_faq.html,1,,"Remember, that creatures in the chain need to be adjacent to each other vertically, horizontally or diagonally.",记住，链中的生物必须在垂直、水平或对角方向上彼此相邻。
+H0193,minigame_permanent_faq.html,1,,"If you manage to make the chain long enough, bonuses will appear on the game screen. You can see them in the lower right hand corner.",如果你能连成足够长的链，游戏屏幕上就会出现奖励道具。你可以在右下角看到它们。
+H0194,minigame_permanent_faq.html,1,,"If this bonus is in your chain, you’ll get double the points for it.",如果这条链中包含这个奖励道具，你就能获得双倍分数。
+H0195,minigame_permanent_faq.html,1,,Activating this bonus will give you an additional turn.,启用这个奖励道具将给你一个额外的回合。
+H0196,minigame_permanent_faq.html,1,,"And this one will remove one kind of sea creatures from the game screen. Be careful, though, because it will remove the attached bonuses along with the creatures.",而这个奖励道具会从游戏屏幕上清除一种海洋生物。不过要当心，它会连同生物一起清除附着的奖励道具。
+H0197,minigame_permanent_faq.html,1,,"Not all sea creatures are willing to lie on the shore and wait for the tide to come in or for a tourist to walk by. Some of them are taking matters into their own fins! If you feel a challenge is too hard, find them!",并非所有海洋生物都愿意躺在岸上等潮水涨起或游客路过。有些已经主动出击了！如果你觉得挑战太难，就去找它们吧！
+H0198,minigame_permanent_faq.html,1,,"It’s simple: just tap the creature whose assistance you want, and then tap the desired slot.",很简单：只需点击你想求助的生物，然后点击想要放置的格子。
+H0199,minigame_permanent_faq.html,1,,Don't have an assistant? Not to worry. Just tap its icon or visit the shop.,没有助手？别担心。点击它的图标或前往商店即可。
+H0200,minigame_permanent_faq.html,1,,Don't know what each assistant does? Find out by tapping the information button and reading the description!,不知道每个助手有什么作用？点击信息按钮查看说明即可！
+H0201,minigame_permanent_faq.html,1,,"It’s important to prepare well before difficult games. Choose one or several boosters, and they will be used in the next game.",在困难的游戏前做好准备很重要。选择一个或多个强化道具，它们将在下一局游戏中生效。
+H0202,minigame_permanent_faq.html,1,,Don’t know how a certain booster works? Tap the information button next to it.,不知道某个强化道具有什么用？点击它旁边的信息按钮。
+H0203,minigame_permanent_faq.html,1,,"The more you play, the more difficult the game becomes. If at some point you feel that the game is unbeatable, just wait while the gamepad icon turns grey and the difficulty level drops down. Wait long enough, and the difficulty will return to its lowest level.",你玩得越多，游戏就越难。如果某一刻你觉得游戏已经无法取胜，只需等待游戏手柄图标变灰、难度下降即可。等得够久，难度就会回到最低水平。
+H0204,minigame_permanent_faq.html,1,,"But keep in mind that in order to get the best mini game rewards, you’ll need to play on high difficulty levels. The gamepad icon will fill up and the difficulty level will increase every time you win.",但请记住，要获得最好的迷你游戏奖励，你需要在较高难度下进行游戏。每赢一局，游戏手柄图标就会填充一些，难度也会随之提高。
+H0205,minigame_permanent_faq.html,1,,"Even the toughest players need to rest sometimes. Every mini game consumes some energy, and when you’re out of it, you’ll need to take a break. Of course, you can always instantly replenish your energy by spending piasters.",即使是最厉害的玩家有时也需要休息。每局迷你游戏都会消耗一些能量，能量用完后你就得休息一下。当然，你也可以随时花费皮阿斯特立即补满能量。
+H0206,minigame_permanent_faq.html,1,,"By winning mini games and gaining points, you receive rating as your reward, which can be used for several things:",通过赢得迷你游戏并累积分数，你会获得评级作为奖励，评级有多种用途：
+H0207,minigame_permanent_faq.html,1,,- Completing daily quests.,- 完成每日任务。
+H0208,minigame_permanent_faq.html,1,,"- Forming the top players list. Depending on your place on the list, you'll receive a unique reward at the end of the rating week.",- 组成顶级玩家排行榜。根据你在榜单上的名次，你将在评级周结束时获得独特的奖励。
+H0209,minigame_permanent_faq.html,1,,Tap the Rating button to find out about your daily rating and possible reward.,点击“评级”按钮，了解你的每日评级以及可能获得的奖励。
+H0210,minigame_permanent_faq.html,1,,"Note: when the rating week is not active, you can check the ratings of the previous week’s winners.",注意：当评级周未开启时，你可以查看上一周优胜者的排名。
+H0211,minigame_permanent_faq.html,1,,- Rating points are also needed to achieve new ranks.,- 达到新的等级也需要评级积分。
+H0212,minigame_permanent_faq.html,1,,Ranks are titles given to players. There are a total of nine rankings from novice to ace.,等级是授予玩家的头衔。从新手到王牌共有九个等级。
+H0213,minigame_permanent_faq.html,1,,"At first, it’s enough to play the mini game in order to advance in rank. The top three titles, however, are given only to a limited number of players. To reach these ranks, you need to acquire more rating points than your opponents.",起初，只需玩迷你游戏就能提升等级。不过，最高的三个头衔只授予数量有限的玩家。要达到这些等级，你需要获得比对手更多的评级积分。
+H0214,minigame_permanent_faq.html,1,,"Players in the top three ranks, from expert to ace, receive a daily reward. New rewards are not given out until the previous one has been claimed.",排名前三的等级（从专家到王牌）的玩家每天都能获得奖励。新奖励要等上一个奖励领取后才会发放。
+H0215,minigame_permanent_faq.html,1,,"List of ranks, required rating, and maximum number of players",等级列表、所需评级积分及最大玩家数量
+H0216,minigame_permanent_faq.html,1,,Novice — this title is awarded to players with less than 240 rating points.,新手——授予评级积分低于 240 分的玩家。
+H0217,minigame_permanent_faq.html,1,,Apprentice — this title is awarded to players with more than 240 rating points.,学徒——授予评级积分高于 240 分的玩家。
+H0218,minigame_permanent_faq.html,1,,Amateur — this title is awarded to players with more than 960 rating points.,业余玩家——授予评级积分高于 960 分的玩家。
+H0219,minigame_permanent_faq.html,1,,Enthusiast — this title is awarded to players with more than 3120 rating points.,热心玩家——授予评级积分高于 3120 分的玩家。
+H0220,minigame_permanent_faq.html,1,,Skilled — this title is awarded to players with more than 7920 rating points.,熟练玩家——授予评级积分高于 7920 分的玩家。
+H0221,minigame_permanent_faq.html,1,,Specialist — this title is awarded to players with more than 16320 rating points.,专业人员——授予评级积分高于 16320 分的玩家。
+H0222,minigame_permanent_faq.html,1,,Expert — this title is awarded to players with more than 28320 rating points (only 140 players can have this rank at once).,专家——授予评级积分高于 28320 分的玩家（同时只有 140 名玩家能拥有此等级）。
+H0223,minigame_permanent_faq.html,1,,Master — this title is awarded to players with more than 46800 rating points (only 55 players can have this rank at once).,大师——授予评级积分高于 46800 分的玩家（同时只有 55 名玩家能拥有此等级）。
+H0224,minigame_permanent_faq.html,1,,Ace — this title is awarded to players with more than 75600 rating points (only 5 players can have this rank at once).,王牌——授予评级积分高于 75600 分的玩家（同时只有 5 名玩家能拥有此等级）。
+H0225,minigame_permanent_faq.html,1,,"At first, the mini game might seem difficult, but it gets much easier once you've learned some tricks!",起初迷你游戏可能看起来很难，但一旦掌握了一些技巧，它就会变得容易得多！
+H0226,minigame_permanent_faq.html,1,,"Your success depends on the length of the chains of creatures you select. Two small chains are always worse than one long chain. Sometimes it's wise to remove some smaller chains in order to link a big one. One good chain, especially if it has multiplier bonuses, can easily bring you half the points in the game.",你的成功取决于你连成的生物链的长度。两条短链总是不如一条长链。有时候，明智的做法是先清除一些小链，以便连成一条大链。一条好链，特别是带有倍数奖励道具时，轻松就能为你带来本局一半的分数。
+H0227,minigame_permanent_faq.html,1,,Don’t hesitate to use assistants!,别犹豫，尽管使用助手！
+H0228,minigame_permanent_faq.html,1,,"- The prawn can activate the bonus you need. You can get an additional turn or remove a certain type of creatures from the game screen. Also, sometimes a single shell can prevent you from creating an awesomely long chain. The prawn might save the day in this situation!",- 对虾可以激活你需要的奖励道具。你可以获得一个额外回合，或从游戏屏幕上清除某种类型的生物。此外，有时一个贝壳就能让你无法连成超长的链。这种时候，对虾或许能救场！
+H0229,minigame_permanent_faq.html,1,,"- The pufferfish can activate several bonuses at once. Be careful though, it can wreak havoc on the game screen.",- 河豚可以同时激活多个奖励道具。不过要小心，它可能会把游戏屏幕搅得一团糟。
+H0230,minigame_permanent_faq.html,1,,"- The goldfish might seem useless if you don't know how to use it correctly. First of all, if you have a long chain ready, use this assistant, and you might get a multiplier. That will certainly help! Secondly, the goldfish is extremely useful when paired with the pufferfish: at times their duo can instantly clear the game screen of all unwanted sea creatures.",- 如果你不知道怎么用，金鱼可能看起来毫无用处。首先，如果你已经准备好一条长链，使用这个助手，就有机会获得倍数加成。那肯定会有帮助！其次，金鱼与河豚搭配时非常有用：有时它们这对组合能瞬间清除游戏屏幕上所有不需要的海洋生物。
+H0231,minigame_permanent_faq.html,1,,What do you do if there are only short chains on the screen? This button will help you:,如果屏幕上只剩下短链怎么办？这个按钮能帮到你：
+H0232,minigame_permanent_faq.html,1,,"Once per game, the button will fully refresh the game screen for free. But remember that all the bonuses will be removed along with the sea creatures. It's best to use it at the very start of the game.",每局游戏有一次机会，这个按钮可以免费完全刷新游戏屏幕。但请记住，所有奖励道具会随海洋生物一起被清除。最好在游戏刚开始时使用。
+H0233,preloader.html,1,,Please wait while page is loading...,请稍候，页面正在加载……
+H0234,pvp_faq.html,1,"<a name=""top""> <a href=""#ref11""> </a>","<a name=""top"">\n\n<a href=""#ref11"">How to initiate a fight?</a>","<a name=""top"">\n\n<a href=""#ref11"">如何发起战斗？</a>"
+H0235,pvp_faq.html,2,,How to win?,如何取胜？
+H0236,pvp_faq.html,2,,How is your award determined?,你的奖励是如何确定的？
+H0237,pvp_faq.html,2,,What do you need glory points for?,荣耀积分有什么用？
+H0238,pvp_faq.html,1,,There's now an excellent opportunity to test your mettle and your abilities in an arena competition.,现在有一个绝佳的机会，可以在竞技场比赛中检验你的勇气和实力。
+H0239,pvp_faq.html,1,,Try your strength! Challenge other players and win unique prizes.,来试试你的实力吧！挑战其他玩家，赢取独特奖品。
+H0240,pvp_faq.html,1,,How to initiate a fight?,如何发起战斗？
+H0241,pvp_faq.html,1,,"Before you can take part in the competition, you must build an Arena. Inside it you can check out the Wall of Champions, the list of awards, and sign up for the fight.",在参加比赛之前，你必须建造一座竞技场。在竞技场里，你可以查看冠军墙、奖励列表，并报名参加战斗。
+H0242,pvp_faq.html,1,,You will need willpower to start the fight. You can replenish your willpower by tapping on the Swords icon or by waiting a little.,你需要意志力才能开始战斗。点击剑形图标，或稍等片刻，即可补充意志力。
+H0243,pvp_faq.html,1,,"After you press To the Fight button, a suitable rival will be found for you. It may take some time, so don't close the game.",按下“参战”按钮后，系统会为你匹配合适的对手。这可能需要一点时间，请不要关闭游戏。
+H0244,pvp_faq.html,1,,"Once everybody has been matched up, the fight starts! You'll be forwarded to the Fights window, or a status message will be displayed to you.",所有人都匹配完毕后，战斗就开始了！你会被转到“战斗”窗口，或者会收到一条状态消息。
+H0245,pvp_faq.html,1,,You will need weapons to fight with:,你需要武器才能战斗：
+H0246,pvp_faq.html,1,,You can trade with tourists to get one or buy it directly in the Fights window.,你可以与游客交易获得武器，也可以直接在“战斗”窗口中购买。
+H0247,pvp_faq.html,1,,You win if your rival's Energy Bar is depleted before yours.,如果在你的能量条耗尽之前对手的能量条先空，你就赢了。
+H0248,pvp_faq.html,1,,Try to use all available weapons right after they finish recharging.,尽量在武器装填完毕后立刻使用所有可用武器。
+H0249,pvp_faq.html,1,,"If you win, you will get a unique chest, money, experience and glory points.",如果你获胜，将获得一个独特的宝箱、金钱、经验和荣耀积分。
+H0250,pvp_faq.html,1,,"The arena competition is a collective effort, and your award is determined by how actively you participate and how high you score. Go to the Arena and tap the Awards button to get a detailed list of what you can win.",竞技场比赛是集体协作的成果，你的奖励取决于你参与的积极程度和得分高低。前往竞技场并点击“奖励”按钮，即可查看你可以赢取的详细奖励列表。
+H0251,pvp_faq.html,1,,"Try to win before the time's up. If you run out of time, both sides lose.",尽量在时间结束前取胜。如果时间耗尽，双方都会失败。
+H0252,pvp_faq.html,1,,Don't be upset if you run out of time – it happens to the best of us. You will still get a prize for the damage dealt.,如果时间耗尽了，别灰心——谁都会遇到这种情况。你仍会因造成的伤害而获得奖励。
+H0253,pvp_faq.html,1,,"Your accumulated glory points determine how high relative to other players you place on the Wall of Champions, and your place in turn determines the unique award you will get once the event is completed.",你累积的荣耀积分决定了你在冠军墙上的排名，而你的排名又决定了活动结束后你能获得的独特奖励。
+H0254,pvp_faq.html,1,,Go to the Arena and tap on Score to check your score and possible award.,前往竞技场并点击“积分”按钮，查看你的积分和可能获得的奖励。
+H0255,pvp_permanent_faq.html,1,,You now have a fantastic opportunity to participate in the Merry Battles in the Coliseum!,你现在有一个绝佳的机会参加斗兽场的欢乐战斗！
+H0256,pvp_permanent_faq.html,1,,Test your mettle! Battle other players to win unique prizes.,检验你的勇气！与其他玩家一较高下，赢取独特奖品。
+H0257,pvp_permanent_faq.html,2,,How can I get started?,如何开始？
+H0258,pvp_permanent_faq.html,2,,How do I fight?,如何战斗？
+H0259,pvp_permanent_faq.html,2,,What kinds of weapons are there?,有哪些类型的武器？
+H0260,pvp_permanent_faq.html,2,,How do I select an enemy or ally?,如何选择敌人或队友？
+H0261,pvp_permanent_faq.html,2,,What is effectiveness?,什么是贡献度？
+H0262,pvp_permanent_faq.html,2,,How do I find out how much health my opponent or ally has left?,如何得知对手或队友还剩多少生命值？
+H0263,pvp_permanent_faq.html,2,,What can I find out about a player from their avatar?,通过玩家的头像能了解到什么？
+H0264,pvp_permanent_faq.html,2,,What happens if I run out of health?,生命值耗尽会怎样？
+H0265,pvp_permanent_faq.html,2,,What is the decisive blow?,什么是致命一击？
+H0266,pvp_permanent_faq.html,2,,How do I win?,如何取胜？
+H0267,pvp_permanent_faq.html,2,,How are rewards calculated?,奖励是如何计算的？
+H0268,pvp_permanent_faq.html,2,,Why do I need glory points?,我为什么需要荣耀积分？
+H0269,pvp_permanent_faq.html,2,,What is a medal?,什么是奖章？
+H0270,pvp_permanent_faq.html,1,,"To participate in the battles you need to build the Coliseum. Inside you'll find more\ninformation on player ratings, available rewards, and how to get started.",要参加战斗，你需要建造斗兽场。在里面你可以了解更多\n关于玩家评级、可用奖励以及如何开始的信息。
+H0271,pvp_permanent_faq.html,1,,"To begin a battle you will need willpower, which you can top up by clicking on the icon with\nthe swords or by waiting for it to fill up on its own.",开始战斗需要意志力，你可以点击剑形图标来补充，\n或者等待它自行恢复。
+H0272,pvp_permanent_faq.html,1,,"Click ""Join the battle!"" to begin participant selection. That can take some time, so don't\nget out of the game.",点击“加入战斗！”开始选择参与者。这可能需要一点时间，所以\n请不要退出游戏。
+H0273,pvp_permanent_faq.html,1,,"When all the participants have been selected, you will be taken to the battle window, or you\nwill get a system message.",所有参与者选定后，你将进入战斗窗口，\n或者会收到一条系统消息。
+H0274,pvp_permanent_faq.html,1,,You will need to be armed with a weapon:,你需要用武器武装自己：
+H0275,pvp_permanent_faq.html,1,,"You can barter with tourists to get one or buy one in the battle window.\nTo strike, choose a weapon and tap Use. Note that weapons take time to reload. More\nexpensive weapons inflict more damage.",你可以与游客以物易物换得武器，也可以在战斗窗口中购买。\n要进行攻击，选择一件武器并点击“使用”。注意，武器需要时间重新装填。\n越昂贵的武器造成的伤害越高。
+H0276,pvp_permanent_faq.html,1,,"Weapons are divided into two categories: Attack and Special. In the Attack section, you will\nfind weapons that deal damage. In the Special section, there are weapons that restore health or\nimpose effects on their targets.",武器分为两类：攻击型和特殊型。在“攻击”栏中，你会\n找到造成伤害的武器。在“特殊”栏中，则有恢复生命值或\n对目标施加效果的武器。
+H0277,pvp_permanent_faq.html,1,,Health Restorers:,生命恢复器：
+H0278,pvp_permanent_faq.html,1,,Effect Weapons:,效果武器：
+H0279,pvp_permanent_faq.html,1,"<a href=""#top""> </a> <a name=""ref14""> </a>","<a href=""#top"">Back to Top</a>\n\n<a name=""ref14""></a>","<a href=""#top"">返回顶部</a>\n\n<a name=""ref14""></a>"
+H0280,pvp_permanent_faq.html,1,,"To select an enemy or ally, tap on their name in the corresponding list. A frame will appear\naround the target when you have selected it. At the beginning of a battle you and the first\nenemy on the list are selected by default.",要选择敌人或队友，请在对应列表中点击其名字。\n选中目标后，目标周围会出现边框。战斗开始时，默认选中你以及\n列表中的第一个敌人。
+H0281,pvp_permanent_faq.html,1,,"Effectiveness is an indicator of all the useful actions which the player takes in battle. It\nfactors in damage dealt, healing done, and positive and negative effects.",贡献度是玩家在战斗中所采取的所有有效行动的指标。它\n综合计算了造成的伤害、治疗量以及正面和负面效果。
+H0282,pvp_permanent_faq.html,1,,The leader of each team is determined by their effectiveness.,每支队伍的队长根据其贡献度决定。
+H0283,pvp_permanent_faq.html,1,"<a href=""#top""> </a> <a name=""ref16""> </a>","<a href=""#top"">Back to Top</a>\n\n<a name=""ref16""></a>","<a href=""#top"">返回顶部</a>\n\n<a name=""ref16""></a>"
+H0284,pvp_permanent_faq.html,1,,"The health of opponents and allies is shown on a bar under their names on the list of\nplayers. The smaller the bar, the less health left. To see the precise numerical value, just\nselect a player and their health will be shown under their avatar.",对手和队友的生命值显示在玩家列表中\n其名字下方的条上。条越短，剩余生命值越少。要查看精确数值，只需\n选中一名玩家，其生命值就会显示在头像下方。
+H0285,pvp_permanent_faq.html,1,,"When you select a player, their avatar will appear above the list along with other\ninformation: a rank symbol, name, effectiveness, number of decisive blows, and effect icons.",选中一名玩家后，其头像会连同其他信息\n显示在列表上方：军衔标志、名字、贡献度、致命一击次数以及效果图标。
+H0286,pvp_permanent_faq.html,1,,"If your health reaches 0, then you will be out of battle, and unable to use any weapons\nuntil the battle is over. You can still select players and see how the battle goes.",如果你的生命值降到 0，你就会退出战斗，并且在战斗结束前无法使用任何武器。\n你仍然可以选中玩家并观看战斗进程。
+H0287,pvp_permanent_faq.html,1,,"The decisive blow is the final one against an enemy, after which they leave the battle.\nEvery decisive blow you do in a battle adds to your effectiveness. The number of decisive blows\na player deals in a battle is shown near their effectiveness on their avatar.",致命一击是针对敌人的最后一击，之后对方就会离开战斗。\n你在战斗中每完成一次致命一击，都会增加你的贡献度。玩家在战斗中完成的致命一击次数\n显示在其头像旁的贡献度旁边。
+H0288,pvp_permanent_faq.html,1,,You win by reducing all your enemies' health to zero first.,先把所有敌人的生命值降为零，你就获胜了。
+H0289,pvp_permanent_faq.html,1,,Try to use all your weapons just after they are recharged.,尽量在武器刚装填完毕时就使用它们。
+H0290,pvp_permanent_faq.html,1,,"Winning gets you a unique chest, money, experience, glory points, and medals.",获胜后你将获得一个独特的宝箱、金钱、经验、荣耀积分和奖章。
+H0291,pvp_permanent_faq.html,1,,Battle rewards depend on how active you were and how you finished. Head over to the\nColiseum and tap Reward to find out more about the prizes.,战斗奖励取决于你的活跃程度和最终名次。前往斗兽场并点击“奖励”，\n了解更多奖品信息。
+H0292,pvp_permanent_faq.html,1,,"Try to win before time runs out. If the battle ends and both opponents have energy left,\nthey both lose.",尽量在时间耗尽前取胜。如果战斗结束时双方都还有能量，\n则双方均告失败。
+H0293,pvp_permanent_faq.html,1,,Don't feel bad if you don't win. You'll still get a consolation prize for the damage\nyou do!,如果没有获胜，也别难过。你仍会因造成的伤害\n获得安慰奖！
+H0294,pvp_permanent_faq.html,1,,Players are rated by their glory points. At the end of tournament weeks you get additional\nunique awards depending on your rating.,玩家按荣耀积分进行排名。锦标赛周结束时，你将根据排名获得额外的\n独特奖励。
+H0295,pvp_permanent_faq.html,1,,Head over to the Coliseum and tap Rating to learn more about your rating and prizes\navailable.,前往斗兽场并点击“评级”，了解更多关于你的评级和\n可用奖品的信息。
+H0296,pvp_permanent_faq.html,1,,"Note: during non-tournament weeks you can check out the list of winners and best\nplayers from the week before. During those weeks you cannot earn glory points, but you can\nbattle for unique prizes and unlock achievements.",注意：在非锦标赛周，你可以查看上一周的优胜者和最佳\n玩家名单。在这些周里你无法获得荣耀积分，但你可以\n参加战斗赢取独特奖品并解锁成就。
+H0297,pvp_permanent_faq.html,1,"<a href=""#top""> </a> <a name=""ref23""> </a>","<a href=""#top"">Back to Top</a>\n\n<a name=""ref23""></a>","<a href=""#top"">返回顶部</a>\n\n<a name=""ref23""></a>"
+H0298,pvp_permanent_faq.html,1,,A medal is a unique award you get for participating in battles. You can spend medals you've\nsaved up in a special section of the store to buy something really valuable.,奖章是你参加战斗获得的独特奖励。你可以用积攒的奖章\n在商店的特别专区购买真正有价值的东西。
+H0299,pvp_permanent_faq.html,1,,Ranks are titles given to the best participants in Merry Battles. There are 13 ranks: from Cabin\nBoy to Pirate King.,等级是授予欢乐战斗中最优秀参与者的头衔。共有 13 个等级：从见习水手\n到海盗王。
+H0300,pvp_permanent_faq.html,1,,At first you can receive a new rank just by winning Merry Battles.,起初，你只需赢得欢乐战斗就能获得新等级。
+H0301,pvp_permanent_faq.html,1,,"Only a limited number of people can have the seven highest ranks. To get them, you have to get\nmore wins than your opponents.",只有有限的玩家能拥有最高的七个等级。要达到它们，你必须比对手\n赢得更多。
+H0302,pvp_permanent_faq.html,1,,Those who hold ranks from Navigator to Pirate King receive rewards every day. New rewards won't\ncome until you collect your old one.,拥有从领航员到海盗王这些等级的人每天都能获得奖励。旧奖励未领取前，\n新奖励不会发放。
+H0303,pvp_permanent_faq.html,1,,"The list of ranks, the number of wins required, and the maximum number of players who can have\nthis rank at one time:",等级列表、所需胜场数以及同时拥有该等级的最大\n玩家数量：
+H0304,pvp_permanent_faq.html,1,,"Cabin Boy is the novice title, for players who have\nless than 10 wins.",见习水手是新手头衔，授予\n胜场少于 10 场的玩家。
+H0305,pvp_permanent_faq.html,1,,Pirate is the title for players who have 10 wins.,海盗是拥有 10 场胜利的玩家的头衔。
+H0306,pvp_permanent_faq.html,1,,Ship's Doctor is the title for players who have 100\nwins.,船医是拥有 100 场胜利\n的玩家的头衔。
+H0307,pvp_permanent_faq.html,1,,Rapparee is the title for players who have 250 wins.,拉帕里是拥有 250 场胜利的玩家的头衔。
+H0308,pvp_permanent_faq.html,1,,Cannoneer is the title for players who have 500 wins.,炮手是拥有 500 场胜利的玩家的头衔。
+H0309,pvp_permanent_faq.html,1,,Boatswain is the title for players who have 750 wins.,水手长是拥有 750 场胜利的玩家的头衔。
+H0310,pvp_permanent_faq.html,1,,Navigator is the title for players who have 1000 wins\n(only 150 players can have this title at one time).,领航员是拥有 1000 场胜利的玩家的头衔\n（同时只有 150 名玩家能拥有此头衔）。
+H0311,pvp_permanent_faq.html,1,,First Mate is the title for players who have 1500 wins\n(only 50 players can have this title at one time).,大副是拥有 1500 场胜利的玩家的头衔\n（同时只有 50 名玩家能拥有此头衔）。
+H0312,pvp_permanent_faq.html,1,,Quartermaster is the title for players who have 2000\nwins (only 25 players can have this title at one time).,军需官是拥有 2000 场胜利的玩家的头衔\n（同时只有 25 名玩家能拥有此头衔）。
+H0313,pvp_permanent_faq.html,1,,Captain is the title for players who have 2500 wins\n(only 15 players can have this title at one time).,船长是拥有 2500 场胜利的玩家的头衔\n（同时只有 15 名玩家能拥有此头衔）。
+H0314,pvp_permanent_faq.html,1,,Pirate Baron is the title for players who have 3000\nwins (only 7 players can have this title at one time).,海盗男爵是拥有 3000 场胜利的玩家的头衔\n（同时只有 7 名玩家能拥有此头衔）。
+H0315,pvp_permanent_faq.html,1,,Governor is the title for players who have 4000 wins\n(only 2 players can have this title at one time).,总督是拥有 4000 场胜利的玩家的头衔\n（同时只有 2 名玩家能拥有此头衔）。
+H0316,pvp_permanent_faq.html,1,,Pirate King is the title for a player with 5000 wins\n(only 1 player can have this title at a time).,海盗王是拥有 5000 场胜利的玩家的头衔\n（同时只有 1 名玩家能拥有此头衔）。
+H0317,thanksgiving_faq.html,1,,Do you want to create gorgeous meals? Our cooks have invented a special system that will help you prepare the yummiest food with minimal effort!,想要做出丰盛的美味吗？我们的厨师发明了一套特别的系统，帮你用最少的功夫做出最好吃的食物！
+H0318,thanksgiving_faq.html,1,,Study these directions and start cooking.,看看这些说明，然后开始烹饪吧。
+H0319,thanksgiving_faq.html,1,,You can get the ingredients from tourists visiting your Island. Each of them gives you a certain number of points. Here is the list of ingredients:,你可以从到访你岛屿的游客那里获得食材。他们每个人都会给你一定数量的积分。以下是食材清单：
+H0320,thanksgiving_faq.html,1,,Tap the icons above your tourists’ heads and get the ingredients. The number of points determines the dish you’ll get in the end:,点击游客头顶上方的图标即可获得食材。积分的多少决定了你最终能做出的菜肴：
+H0321,thanksgiving_faq.html,1,,"You can see the number of points below the button. If you have enough points to cook, you’ll see a picture of your dish. Tap the button and get your reward!",你可以在按钮下方看到积分数量。如果积分足够烹饪，你就会看到菜肴的图片。点击按钮领取奖励吧！
+H0322,thanksgiving_faq.html,1,,"Be careful! If you get more than 21 points, the dish will be ruined!",小心！如果积分超过 21 分，菜肴就会被毁掉！
+H0323,thanksgiving_faq.html,1,,"But don't get upset: Even if you fail, you will still get the same number of secret recipes!",不过别难过：即使失败了，你仍然会获得同样数量的神秘配方！
+H0324,whatsnew.htm,1,,WHAT'S NEW IN THE VERSION 1.1:,1.1 版本的新内容：
+H0325,whatsnew.htm,1,,- Money collection with one tap,- 一键收取金钱
+H0326,whatsnew.htm,1,,- Moving the facilities for free,- 免费移动设施
+H0327,whatsnew.htm,1,,- Roads building for free,- 免费修建道路
+H0328,whatsnew.htm,1,,- Building of facilities on water regions,- 可在水域上建造设施
+H0329,whatsnew.htm,1,,- Game play was diversified,- 游戏玩法更加多样化
+H0330,whatsnew.htm,1,,- More than 10 new facilities added,- 新增 10 多个新设施
+H0331,whatsnew.htm,1,,"- More than 120 rewards added, win the rewards and receive bonuses for this",- 新增 120 多个奖励，赢得奖励即可获得加成
+H0332,whatsnew.htm,1,,- New ingame ratings added,- 新增游戏内评级
+H0333,whatsnew.htm,1,,"- The buildings, bringing income in piastres, appeared",- 新增可用皮阿斯特带来收益的建筑
+H0334,whatsnew.htm,1,,- Several ways to earn piastres added,- 新增多种赚取皮阿斯特的途径
+H0335,whatsnew.htm,1,,- The game was fully rebalanced,- 对游戏进行了全面平衡调整
+H0336,whatsnew.htm,1,,"- The translations in German, French, Italian, Spanish and Chinese are added",- 新增德语、法语、意大利语、西班牙语和中文翻译
+H0337,whatsnew.htm,1,,- And many-many other things,- 以及更多更多内容
