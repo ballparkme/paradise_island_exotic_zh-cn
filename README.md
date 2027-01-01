@@ -131,6 +131,13 @@ unzip -t ../IslandExotic2_zh.ipa | tail -n 5
 
 ---
 
+## 参考链接
+
+- [Legacy Store — Paradise Island: Exotic (App ID: 396958695)](https://legacystore.app/app/396958695)：收录了该应用的元数据及历史版本记录（本汉化仅适用于其中的 **`2.9.16 (28)`** / `iOS 7.0+`，约 63.6 MB，注意勿与 `1.1.1` 混淆；第三方归档站，内容有效性请自行甄别）
+
+---
+
 ## 许可与致谢
 
 - 仅供怀旧与学习交流使用，游戏版权归原开发商 Game Insight 所有。
+
