@@ -33,7 +33,7 @@
 ### 1. 下载本仓库到工作目录
 
 ```bash
-git clone [https://github.com/ballparkme/paradise_island_exotic_zh-cn.git](https://github.com/ballparkme/paradise_island_exotic_zh-cn.git) ~/Desktop/island_work
+git clone https://github.com/ballparkme/paradise_island_exotic_zh-cn.git ~/Desktop/island_work
 ```
 
 （若直接下载 GitHub ZIP，请解压并将文件夹重命名为 `island_work` 放在 `~/Desktop/` 下。）
